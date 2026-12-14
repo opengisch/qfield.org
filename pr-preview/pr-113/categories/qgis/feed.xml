@@ -34,7 +34,7 @@
 
 
 <div class="gallery-wrapper" 
-     data-gallery-id="gallery-1797231455-427373230"
+     data-gallery-id="gallery-1797231853-806164047"
      data-autoplay="false"
      data-interval="5000"
      data-controls="true"
@@ -62,7 +62,7 @@
 
 <style>
  
-#gallery-1797231455-427373230 .carousel-item .gallery-img {
+#gallery-1797231853-806164047 .carousel-item .gallery-img {
   height: 400px !important;
   width: 100% !important;
   object-fit: cover !important;
@@ -70,11 +70,11 @@
   display: block !important;
 }
 
-#gallery-1797231455-427373230 .carousel-item {
+#gallery-1797231853-806164047 .carousel-item {
   height: auto;
 }
 
-#gallery-1797231455-427373230 .carousel-item .figure {
+#gallery-1797231853-806164047 .carousel-item .figure {
   margin: 0;
   width: 100%;
   display: flex;
@@ -83,11 +83,11 @@
   text-align: center;
 }
 
-#gallery-1797231455-427373230 .carousel-item .figure .gallery-img {
+#gallery-1797231853-806164047 .carousel-item .figure .gallery-img {
   width: 100% !important;
 }
 
-#gallery-1797231455-427373230 .carousel-item .figure .figure-caption {
+#gallery-1797231853-806164047 .carousel-item .figure .figure-caption {
   position: absolute;
   bottom: 1rem;
   left: 50%;
@@ -96,13 +96,13 @@
 }
 
 @media (max-width: 768px) {
-  #gallery-1797231455-427373230 .carousel-item .gallery-img {
+  #gallery-1797231853-806164047 .carousel-item .gallery-img {
     height: 300px !important;
   }
 }
 
 @media (max-width: 576px) {
-  #gallery-1797231455-427373230 .carousel-item .gallery-img {
+  #gallery-1797231853-806164047 .carousel-item .gallery-img {
     height: 250px !important;
   }
 }
@@ -153,7 +153,7 @@ I spoke about where we’re headed next, what new features are coming, and how w
 
 
 <div class="gallery-wrapper" 
-     data-gallery-id="gallery-1797231456-501771995"
+     data-gallery-id="gallery-1797231855-321471039"
      data-autoplay="false"
      data-interval="5000"
      data-controls="true"
@@ -181,7 +181,7 @@ I spoke about where we’re headed next, what new features are coming, and how w
 
 <style>
  
-#gallery-1797231456-501771995 .carousel-item .gallery-img {
+#gallery-1797231855-321471039 .carousel-item .gallery-img {
   height: 400px !important;
   width: 100% !important;
   object-fit: cover !important;
@@ -189,11 +189,11 @@ I spoke about where we’re headed next, what new features are coming, and how w
   display: block !important;
 }
 
-#gallery-1797231456-501771995 .carousel-item {
+#gallery-1797231855-321471039 .carousel-item {
   height: auto;
 }
 
-#gallery-1797231456-501771995 .carousel-item .figure {
+#gallery-1797231855-321471039 .carousel-item .figure {
   margin: 0;
   width: 100%;
   display: flex;
@@ -202,11 +202,11 @@ I spoke about where we’re headed next, what new features are coming, and how w
   text-align: center;
 }
 
-#gallery-1797231456-501771995 .carousel-item .figure .gallery-img {
+#gallery-1797231855-321471039 .carousel-item .figure .gallery-img {
   width: 100% !important;
 }
 
-#gallery-1797231456-501771995 .carousel-item .figure .figure-caption {
+#gallery-1797231855-321471039 .carousel-item .figure .figure-caption {
   position: absolute;
   bottom: 1rem;
   left: 50%;
@@ -215,13 +215,13 @@ I spoke about where we’re headed next, what new features are coming, and how w
 }
 
 @media (max-width: 768px) {
-  #gallery-1797231456-501771995 .carousel-item .gallery-img {
+  #gallery-1797231855-321471039 .carousel-item .gallery-img {
     height: 300px !important;
   }
 }
 
 @media (max-width: 576px) {
-  #gallery-1797231456-501771995 .carousel-item .gallery-img {
+  #gallery-1797231855-321471039 .carousel-item .gallery-img {
     height: 250px !important;
   }
 }
@@ -240,7 +240,7 @@ Definitely not our last one. 💚</p>
 
 
 <div class="gallery-wrapper" 
-     data-gallery-id="gallery-1797231458-926640825"
+     data-gallery-id="gallery-1797231858-946117732"
      data-autoplay="false"
      data-interval="5000"
      data-controls="true"
@@ -268,7 +268,7 @@ Definitely not our last one. 💚</p>
 
 <style>
  
-#gallery-1797231458-926640825 .carousel-item .gallery-img {
+#gallery-1797231858-946117732 .carousel-item .gallery-img {
   height: 400px !important;
   width: 100% !important;
   object-fit: cover !important;
@@ -276,11 +276,11 @@ Definitely not our last one. 💚</p>
   display: block !important;
 }
 
-#gallery-1797231458-926640825 .carousel-item {
+#gallery-1797231858-946117732 .carousel-item {
   height: auto;
 }
 
-#gallery-1797231458-926640825 .carousel-item .figure {
+#gallery-1797231858-946117732 .carousel-item .figure {
   margin: 0;
   width: 100%;
   display: flex;
@@ -289,11 +289,11 @@ Definitely not our last one. 💚</p>
   text-align: center;
 }
 
-#gallery-1797231458-926640825 .carousel-item .figure .gallery-img {
+#gallery-1797231858-946117732 .carousel-item .figure .gallery-img {
   width: 100% !important;
 }
 
-#gallery-1797231458-926640825 .carousel-item .figure .figure-caption {
+#gallery-1797231858-946117732 .carousel-item .figure .figure-caption {
   position: absolute;
   bottom: 1rem;
   left: 50%;
@@ -302,13 +302,13 @@ Definitely not our last one. 💚</p>
 }
 
 @media (max-width: 768px) {
-  #gallery-1797231458-926640825 .carousel-item .gallery-img {
+  #gallery-1797231858-946117732 .carousel-item .gallery-img {
     height: 300px !important;
   }
 }
 
 @media (max-width: 576px) {
-  #gallery-1797231458-926640825 .carousel-item .gallery-img {
+  #gallery-1797231858-946117732 .carousel-item .gallery-img {
     height: 250px !important;
   }
 }
@@ -329,7 +329,7 @@ Definitely not our last one. 💚</p>
 
 
 <div class="gallery-wrapper" 
-     data-gallery-id="gallery-1797231461-288377947"
+     data-gallery-id="gallery-1797231861-505975447"
      data-autoplay="false"
      data-interval="5000"
      data-controls="true"
@@ -357,7 +357,7 @@ Definitely not our last one. 💚</p>
 
 <style>
  
-#gallery-1797231461-288377947 .carousel-item .gallery-img {
+#gallery-1797231861-505975447 .carousel-item .gallery-img {
   height: 400px !important;
   width: 100% !important;
   object-fit: cover !important;
@@ -365,11 +365,11 @@ Definitely not our last one. 💚</p>
   display: block !important;
 }
 
-#gallery-1797231461-288377947 .carousel-item {
+#gallery-1797231861-505975447 .carousel-item {
   height: auto;
 }
 
-#gallery-1797231461-288377947 .carousel-item .figure {
+#gallery-1797231861-505975447 .carousel-item .figure {
   margin: 0;
   width: 100%;
   display: flex;
@@ -378,11 +378,11 @@ Definitely not our last one. 💚</p>
   text-align: center;
 }
 
-#gallery-1797231461-288377947 .carousel-item .figure .gallery-img {
+#gallery-1797231861-505975447 .carousel-item .figure .gallery-img {
   width: 100% !important;
 }
 
-#gallery-1797231461-288377947 .carousel-item .figure .figure-caption {
+#gallery-1797231861-505975447 .carousel-item .figure .figure-caption {
   position: absolute;
   bottom: 1rem;
   left: 50%;
@@ -391,13 +391,13 @@ Definitely not our last one. 💚</p>
 }
 
 @media (max-width: 768px) {
-  #gallery-1797231461-288377947 .carousel-item .gallery-img {
+  #gallery-1797231861-505975447 .carousel-item .gallery-img {
     height: 300px !important;
   }
 }
 
 @media (max-width: 576px) {
-  #gallery-1797231461-288377947 .carousel-item .gallery-img {
+  #gallery-1797231861-505975447 .carousel-item .gallery-img {
     height: 250px !important;
   }
 }
@@ -862,7 +862,7 @@ Geopackages without pyramids are 200 to 400 times slower.</p>
 
 
 <div class="gallery-wrapper" 
-     data-gallery-id="gallery-1797231467-820123676"
+     data-gallery-id="gallery-1797231870-973335036"
      data-autoplay="false"
      data-interval="5000"
      data-controls="true"
@@ -891,7 +891,7 @@ Geopackages without pyramids are 200 to 400 times slower.</p>
 
 <style>
  
-#gallery-1797231467-820123676 .carousel-item .gallery-img {
+#gallery-1797231870-973335036 .carousel-item .gallery-img {
   height: 400px !important;
   width: 100% !important;
   object-fit: cover !important;
@@ -899,11 +899,11 @@ Geopackages without pyramids are 200 to 400 times slower.</p>
   display: block !important;
 }
 
-#gallery-1797231467-820123676 .carousel-item {
+#gallery-1797231870-973335036 .carousel-item {
   height: auto;
 }
 
-#gallery-1797231467-820123676 .carousel-item .figure {
+#gallery-1797231870-973335036 .carousel-item .figure {
   margin: 0;
   width: 100%;
   display: flex;
@@ -912,11 +912,11 @@ Geopackages without pyramids are 200 to 400 times slower.</p>
   text-align: center;
 }
 
-#gallery-1797231467-820123676 .carousel-item .figure .gallery-img {
+#gallery-1797231870-973335036 .carousel-item .figure .gallery-img {
   width: 100% !important;
 }
 
-#gallery-1797231467-820123676 .carousel-item .figure .figure-caption {
+#gallery-1797231870-973335036 .carousel-item .figure .figure-caption {
   position: absolute;
   bottom: 1rem;
   left: 50%;
@@ -925,13 +925,13 @@ Geopackages without pyramids are 200 to 400 times slower.</p>
 }
 
 @media (max-width: 768px) {
-  #gallery-1797231467-820123676 .carousel-item .gallery-img {
+  #gallery-1797231870-973335036 .carousel-item .gallery-img {
     height: 300px !important;
   }
 }
 
 @media (max-width: 576px) {
-  #gallery-1797231467-820123676 .carousel-item .gallery-img {
+  #gallery-1797231870-973335036 .carousel-item .gallery-img {
     height: 250px !important;
   }
 }
@@ -1136,7 +1136,7 @@ Marco Bernasocchi then welcomed everyone and introduced our company. We had thre
 
 
 <div class="gallery-wrapper" 
-     data-gallery-id="gallery-1797231464-175873416"
+     data-gallery-id="gallery-1797231866-733115885"
      data-autoplay="false"
      data-interval="5000"
      data-controls="true"
@@ -1165,7 +1165,7 @@ Marco Bernasocchi then welcomed everyone and introduced our company. We had thre
 
 <style>
  
-#gallery-1797231464-175873416 .carousel-item .gallery-img {
+#gallery-1797231866-733115885 .carousel-item .gallery-img {
   height: 400px !important;
   width: 100% !important;
   object-fit: cover !important;
@@ -1173,11 +1173,11 @@ Marco Bernasocchi then welcomed everyone and introduced our company. We had thre
   display: block !important;
 }
 
-#gallery-1797231464-175873416 .carousel-item {
+#gallery-1797231866-733115885 .carousel-item {
   height: auto;
 }
 
-#gallery-1797231464-175873416 .carousel-item .figure {
+#gallery-1797231866-733115885 .carousel-item .figure {
   margin: 0;
   width: 100%;
   display: flex;
@@ -1186,11 +1186,11 @@ Marco Bernasocchi then welcomed everyone and introduced our company. We had thre
   text-align: center;
 }
 
-#gallery-1797231464-175873416 .carousel-item .figure .gallery-img {
+#gallery-1797231866-733115885 .carousel-item .figure .gallery-img {
   width: 100% !important;
 }
 
-#gallery-1797231464-175873416 .carousel-item .figure .figure-caption {
+#gallery-1797231866-733115885 .carousel-item .figure .figure-caption {
   position: absolute;
   bottom: 1rem;
   left: 50%;
@@ -1199,13 +1199,13 @@ Marco Bernasocchi then welcomed everyone and introduced our company. We had thre
 }
 
 @media (max-width: 768px) {
-  #gallery-1797231464-175873416 .carousel-item .gallery-img {
+  #gallery-1797231866-733115885 .carousel-item .gallery-img {
     height: 300px !important;
   }
 }
 
 @media (max-width: 576px) {
-  #gallery-1797231464-175873416 .carousel-item .gallery-img {
+  #gallery-1797231866-733115885 .carousel-item .gallery-img {
     height: 250px !important;
   }
 }
@@ -1224,7 +1224,7 @@ Marco Bernasocchi then welcomed everyone and introduced our company. We had thre
 
 
 <div class="gallery-wrapper" 
-     data-gallery-id="gallery-1797231464-176270506"
+     data-gallery-id="gallery-1797231866-733660741"
      data-autoplay="false"
      data-interval="5000"
      data-controls="true"
@@ -1315,7 +1315,7 @@ Marco Bernasocchi then welcomed everyone and introduced our company. We had thre
 
 <style>
  
-#gallery-1797231464-176270506 .carousel-item .gallery-img {
+#gallery-1797231866-733660741 .carousel-item .gallery-img {
   height: 400px !important;
   width: 100% !important;
   object-fit: cover !important;
@@ -1323,11 +1323,11 @@ Marco Bernasocchi then welcomed everyone and introduced our company. We had thre
   display: block !important;
 }
 
-#gallery-1797231464-176270506 .carousel-item {
+#gallery-1797231866-733660741 .carousel-item {
   height: auto;
 }
 
-#gallery-1797231464-176270506 .carousel-item .figure {
+#gallery-1797231866-733660741 .carousel-item .figure {
   margin: 0;
   width: 100%;
   display: flex;
@@ -1336,11 +1336,11 @@ Marco Bernasocchi then welcomed everyone and introduced our company. We had thre
   text-align: center;
 }
 
-#gallery-1797231464-176270506 .carousel-item .figure .gallery-img {
+#gallery-1797231866-733660741 .carousel-item .figure .gallery-img {
   width: 100% !important;
 }
 
-#gallery-1797231464-176270506 .carousel-item .figure .figure-caption {
+#gallery-1797231866-733660741 .carousel-item .figure .figure-caption {
   position: absolute;
   bottom: 1rem;
   left: 50%;
@@ -1349,13 +1349,13 @@ Marco Bernasocchi then welcomed everyone and introduced our company. We had thre
 }
 
 @media (max-width: 768px) {
-  #gallery-1797231464-176270506 .carousel-item .gallery-img {
+  #gallery-1797231866-733660741 .carousel-item .gallery-img {
     height: 300px !important;
   }
 }
 
 @media (max-width: 576px) {
-  #gallery-1797231464-176270506 .carousel-item .gallery-img {
+  #gallery-1797231866-733660741 .carousel-item .gallery-img {
     height: 250px !important;
   }
 }

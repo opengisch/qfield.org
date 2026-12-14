@@ -4,9 +4,9 @@
   xmlns:media="http://search.yahoo.com/mrss/"
   xmlns:content="http://purl.org/rss/1.0/modules/content/">
   <channel>
-    <title>GIS on QField - Efficient field work built for QGIS</title>
+    <title>Gis on QField - Efficient field work built for QGIS</title>
     <link>https://qfield.org/pr-preview/pr-113/categories/gis/</link>
-    <description>Recent content in GIS on QField - Efficient field work built for QGIS</description>
+    <description>Recent content in Gis on QField - Efficient field work built for QGIS</description>
     <generator>Hugo</generator>
     <language>en-US</language>
     
@@ -638,7 +638,7 @@ Do you need help setting up complex forms? Don&rsquo;t hesitate to <a href="/pr-
 
 
 <div class="gallery-wrapper" 
-     data-gallery-id="gallery-1797231470-930917801"
+     data-gallery-id="gallery-1797231875-395681520"
      data-autoplay="false"
      data-interval="5000"
      data-controls="true"
@@ -660,7 +660,7 @@ Do you need help setting up complex forms? Don&rsquo;t hesitate to <a href="/pr-
 
 <style>
  
-#gallery-1797231470-930917801 .carousel-item .gallery-img {
+#gallery-1797231875-395681520 .carousel-item .gallery-img {
   height: 400px !important;
   width: 100% !important;
   object-fit: cover !important;
@@ -668,11 +668,11 @@ Do you need help setting up complex forms? Don&rsquo;t hesitate to <a href="/pr-
   display: block !important;
 }
 
-#gallery-1797231470-930917801 .carousel-item {
+#gallery-1797231875-395681520 .carousel-item {
   height: auto;
 }
 
-#gallery-1797231470-930917801 .carousel-item .figure {
+#gallery-1797231875-395681520 .carousel-item .figure {
   margin: 0;
   width: 100%;
   display: flex;
@@ -681,11 +681,11 @@ Do you need help setting up complex forms? Don&rsquo;t hesitate to <a href="/pr-
   text-align: center;
 }
 
-#gallery-1797231470-930917801 .carousel-item .figure .gallery-img {
+#gallery-1797231875-395681520 .carousel-item .figure .gallery-img {
   width: 100% !important;
 }
 
-#gallery-1797231470-930917801 .carousel-item .figure .figure-caption {
+#gallery-1797231875-395681520 .carousel-item .figure .figure-caption {
   position: absolute;
   bottom: 1rem;
   left: 50%;
@@ -694,13 +694,13 @@ Do you need help setting up complex forms? Don&rsquo;t hesitate to <a href="/pr-
 }
 
 @media (max-width: 768px) {
-  #gallery-1797231470-930917801 .carousel-item .gallery-img {
+  #gallery-1797231875-395681520 .carousel-item .gallery-img {
     height: 300px !important;
   }
 }
 
 @media (max-width: 576px) {
-  #gallery-1797231470-930917801 .carousel-item .gallery-img {
+  #gallery-1797231875-395681520 .carousel-item .gallery-img {
     height: 250px !important;
   }
 }
@@ -1007,7 +1007,7 @@ Marco Bernasocchi then welcomed everyone and introduced our company. We had thre
 
 
 <div class="gallery-wrapper" 
-     data-gallery-id="gallery-1797231464-175873416"
+     data-gallery-id="gallery-1797231866-733115885"
      data-autoplay="false"
      data-interval="5000"
      data-controls="true"
@@ -1036,7 +1036,7 @@ Marco Bernasocchi then welcomed everyone and introduced our company. We had thre
 
 <style>
  
-#gallery-1797231464-175873416 .carousel-item .gallery-img {
+#gallery-1797231866-733115885 .carousel-item .gallery-img {
   height: 400px !important;
   width: 100% !important;
   object-fit: cover !important;
@@ -1044,11 +1044,11 @@ Marco Bernasocchi then welcomed everyone and introduced our company. We had thre
   display: block !important;
 }
 
-#gallery-1797231464-175873416 .carousel-item {
+#gallery-1797231866-733115885 .carousel-item {
   height: auto;
 }
 
-#gallery-1797231464-175873416 .carousel-item .figure {
+#gallery-1797231866-733115885 .carousel-item .figure {
   margin: 0;
   width: 100%;
   display: flex;
@@ -1057,11 +1057,11 @@ Marco Bernasocchi then welcomed everyone and introduced our company. We had thre
   text-align: center;
 }
 
-#gallery-1797231464-175873416 .carousel-item .figure .gallery-img {
+#gallery-1797231866-733115885 .carousel-item .figure .gallery-img {
   width: 100% !important;
 }
 
-#gallery-1797231464-175873416 .carousel-item .figure .figure-caption {
+#gallery-1797231866-733115885 .carousel-item .figure .figure-caption {
   position: absolute;
   bottom: 1rem;
   left: 50%;
@@ -1070,13 +1070,13 @@ Marco Bernasocchi then welcomed everyone and introduced our company. We had thre
 }
 
 @media (max-width: 768px) {
-  #gallery-1797231464-175873416 .carousel-item .gallery-img {
+  #gallery-1797231866-733115885 .carousel-item .gallery-img {
     height: 300px !important;
   }
 }
 
 @media (max-width: 576px) {
-  #gallery-1797231464-175873416 .carousel-item .gallery-img {
+  #gallery-1797231866-733115885 .carousel-item .gallery-img {
     height: 250px !important;
   }
 }
@@ -1095,7 +1095,7 @@ Marco Bernasocchi then welcomed everyone and introduced our company. We had thre
 
 
 <div class="gallery-wrapper" 
-     data-gallery-id="gallery-1797231464-176270506"
+     data-gallery-id="gallery-1797231866-733660741"
      data-autoplay="false"
      data-interval="5000"
      data-controls="true"
@@ -1186,7 +1186,7 @@ Marco Bernasocchi then welcomed everyone and introduced our company. We had thre
 
 <style>
  
-#gallery-1797231464-176270506 .carousel-item .gallery-img {
+#gallery-1797231866-733660741 .carousel-item .gallery-img {
   height: 400px !important;
   width: 100% !important;
   object-fit: cover !important;
@@ -1194,11 +1194,11 @@ Marco Bernasocchi then welcomed everyone and introduced our company. We had thre
   display: block !important;
 }
 
-#gallery-1797231464-176270506 .carousel-item {
+#gallery-1797231866-733660741 .carousel-item {
   height: auto;
 }
 
-#gallery-1797231464-176270506 .carousel-item .figure {
+#gallery-1797231866-733660741 .carousel-item .figure {
   margin: 0;
   width: 100%;
   display: flex;
@@ -1207,11 +1207,11 @@ Marco Bernasocchi then welcomed everyone and introduced our company. We had thre
   text-align: center;
 }
 
-#gallery-1797231464-176270506 .carousel-item .figure .gallery-img {
+#gallery-1797231866-733660741 .carousel-item .figure .gallery-img {
   width: 100% !important;
 }
 
-#gallery-1797231464-176270506 .carousel-item .figure .figure-caption {
+#gallery-1797231866-733660741 .carousel-item .figure .figure-caption {
   position: absolute;
   bottom: 1rem;
   left: 50%;
@@ -1220,13 +1220,13 @@ Marco Bernasocchi then welcomed everyone and introduced our company. We had thre
 }
 
 @media (max-width: 768px) {
-  #gallery-1797231464-176270506 .carousel-item .gallery-img {
+  #gallery-1797231866-733660741 .carousel-item .gallery-img {
     height: 300px !important;
   }
 }
 
 @media (max-width: 576px) {
-  #gallery-1797231464-176270506 .carousel-item .gallery-img {
+  #gallery-1797231866-733660741 .carousel-item .gallery-img {
     height: 250px !important;
   }
 }

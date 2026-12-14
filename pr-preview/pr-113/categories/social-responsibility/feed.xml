@@ -219,7 +219,7 @@ Cheers</p>
 
 
 <div class="gallery-wrapper" 
-     data-gallery-id="gallery-1797231451-46735344"
+     data-gallery-id="gallery-1797231848-396790954"
      data-autoplay="false"
      data-interval="5000"
      data-controls="true"
@@ -248,7 +248,7 @@ Cheers</p>
 
 <style>
  
-#gallery-1797231451-46735344 .carousel-item .gallery-img {
+#gallery-1797231848-396790954 .carousel-item .gallery-img {
   height: 400px !important;
   width: 100% !important;
   object-fit: cover !important;
@@ -256,11 +256,11 @@ Cheers</p>
   display: block !important;
 }
 
-#gallery-1797231451-46735344 .carousel-item {
+#gallery-1797231848-396790954 .carousel-item {
   height: auto;
 }
 
-#gallery-1797231451-46735344 .carousel-item .figure {
+#gallery-1797231848-396790954 .carousel-item .figure {
   margin: 0;
   width: 100%;
   display: flex;
@@ -269,11 +269,11 @@ Cheers</p>
   text-align: center;
 }
 
-#gallery-1797231451-46735344 .carousel-item .figure .gallery-img {
+#gallery-1797231848-396790954 .carousel-item .figure .gallery-img {
   width: 100% !important;
 }
 
-#gallery-1797231451-46735344 .carousel-item .figure .figure-caption {
+#gallery-1797231848-396790954 .carousel-item .figure .figure-caption {
   position: absolute;
   bottom: 1rem;
   left: 50%;
@@ -282,13 +282,13 @@ Cheers</p>
 }
 
 @media (max-width: 768px) {
-  #gallery-1797231451-46735344 .carousel-item .gallery-img {
+  #gallery-1797231848-396790954 .carousel-item .gallery-img {
     height: 300px !important;
   }
 }
 
 @media (max-width: 576px) {
-  #gallery-1797231451-46735344 .carousel-item .gallery-img {
+  #gallery-1797231848-396790954 .carousel-item .gallery-img {
     height: 250px !important;
   }
 }
@@ -354,7 +354,7 @@ cheers</p>
 
 
 <div class="gallery-wrapper" 
-     data-gallery-id="gallery-1797231452-930349646"
+     data-gallery-id="gallery-1797231851-329555946"
      data-autoplay="false"
      data-interval="5000"
      data-controls="true"
@@ -389,7 +389,7 @@ cheers</p>
 
 <style>
  
-#gallery-1797231452-930349646 .carousel-item .gallery-img {
+#gallery-1797231851-329555946 .carousel-item .gallery-img {
   height: 400px !important;
   width: 100% !important;
   object-fit: cover !important;
@@ -397,11 +397,11 @@ cheers</p>
   display: block !important;
 }
 
-#gallery-1797231452-930349646 .carousel-item {
+#gallery-1797231851-329555946 .carousel-item {
   height: auto;
 }
 
-#gallery-1797231452-930349646 .carousel-item .figure {
+#gallery-1797231851-329555946 .carousel-item .figure {
   margin: 0;
   width: 100%;
   display: flex;
@@ -410,11 +410,11 @@ cheers</p>
   text-align: center;
 }
 
-#gallery-1797231452-930349646 .carousel-item .figure .gallery-img {
+#gallery-1797231851-329555946 .carousel-item .figure .gallery-img {
   width: 100% !important;
 }
 
-#gallery-1797231452-930349646 .carousel-item .figure .figure-caption {
+#gallery-1797231851-329555946 .carousel-item .figure .figure-caption {
   position: absolute;
   bottom: 1rem;
   left: 50%;
@@ -423,13 +423,13 @@ cheers</p>
 }
 
 @media (max-width: 768px) {
-  #gallery-1797231452-930349646 .carousel-item .gallery-img {
+  #gallery-1797231851-329555946 .carousel-item .gallery-img {
     height: 300px !important;
   }
 }
 
 @media (max-width: 576px) {
-  #gallery-1797231452-930349646 .carousel-item .gallery-img {
+  #gallery-1797231851-329555946 .carousel-item .gallery-img {
     height: 250px !important;
   }
 }
@@ -450,7 +450,7 @@ cheers</p>
 
 
 <div class="gallery-wrapper" 
-     data-gallery-id="gallery-1797231455-385361390"
+     data-gallery-id="gallery-1797231854-134171179"
      data-autoplay="false"
      data-interval="5000"
      data-controls="true"
@@ -488,7 +488,7 @@ cheers</p>
 
 <style>
  
-#gallery-1797231455-385361390 .carousel-item .gallery-img {
+#gallery-1797231854-134171179 .carousel-item .gallery-img {
   height: 400px !important;
   width: 100% !important;
   object-fit: cover !important;
@@ -496,11 +496,11 @@ cheers</p>
   display: block !important;
 }
 
-#gallery-1797231455-385361390 .carousel-item {
+#gallery-1797231854-134171179 .carousel-item {
   height: auto;
 }
 
-#gallery-1797231455-385361390 .carousel-item .figure {
+#gallery-1797231854-134171179 .carousel-item .figure {
   margin: 0;
   width: 100%;
   display: flex;
@@ -509,11 +509,11 @@ cheers</p>
   text-align: center;
 }
 
-#gallery-1797231455-385361390 .carousel-item .figure .gallery-img {
+#gallery-1797231854-134171179 .carousel-item .figure .gallery-img {
   width: 100% !important;
 }
 
-#gallery-1797231455-385361390 .carousel-item .figure .figure-caption {
+#gallery-1797231854-134171179 .carousel-item .figure .figure-caption {
   position: absolute;
   bottom: 1rem;
   left: 50%;
@@ -522,13 +522,13 @@ cheers</p>
 }
 
 @media (max-width: 768px) {
-  #gallery-1797231455-385361390 .carousel-item .gallery-img {
+  #gallery-1797231854-134171179 .carousel-item .gallery-img {
     height: 300px !important;
   }
 }
 
 @media (max-width: 576px) {
-  #gallery-1797231455-385361390 .carousel-item .gallery-img {
+  #gallery-1797231854-134171179 .carousel-item .gallery-img {
     height: 250px !important;
   }
 }
@@ -643,7 +643,7 @@ cheers</p>
       <guid>https://qfield.org/pr-preview/pr-113/blog/2015/01/28/a-star-is-born-qgis-mobile-is-now-qfield/</guid>
       
       <description>&lt;div class=&#34;gallery-wrapper&#34; 
-     data-gallery-id=&#34;gallery-1797231466-548190066&#34;
+     data-gallery-id=&#34;gallery-1797231869-357095646&#34;
      data-autoplay=&#34;false&#34;
      data-interval=&#34;5000&#34;
      data-controls=&#34;true&#34;
@@ -653,7 +653,7 @@ cheers</p>
 
 &lt;style&gt;
  
-#gallery-1797231466-548190066 .carousel-item .gallery-img {
+#gallery-1797231869-357095646 .carousel-item .gallery-img {
   height: 400px !important;
   width: 100% !important;
   object-fit: cover !important;
@@ -661,11 +661,11 @@ cheers</p>
   display: block !important;
 }
 
-#gallery-1797231466-548190066 .carousel-item {
+#gallery-1797231869-357095646 .carousel-item {
   height: auto;
 }
 
-#gallery-1797231466-548190066 .carousel-item .figure {
+#gallery-1797231869-357095646 .carousel-item .figure {
   margin: 0;
   width: 100%;
   display: flex;
@@ -674,11 +674,11 @@ cheers</p>
   text-align: center;
 }
 
-#gallery-1797231466-548190066 .carousel-item .figure .gallery-img {
+#gallery-1797231869-357095646 .carousel-item .figure .gallery-img {
   width: 100% !important;
 }
 
-#gallery-1797231466-548190066 .carousel-item .figure .figure-caption {
+#gallery-1797231869-357095646 .carousel-item .figure .figure-caption {
   position: absolute;
   bottom: 1rem;
   left: 50%;
@@ -687,13 +687,13 @@ cheers</p>
 }
 
 @media (max-width: 768px) {
-  #gallery-1797231466-548190066 .carousel-item .gallery-img {
+  #gallery-1797231869-357095646 .carousel-item .gallery-img {
     height: 300px !important;
   }
 }
 
 @media (max-width: 576px) {
-  #gallery-1797231466-548190066 .carousel-item .gallery-img {
+  #gallery-1797231869-357095646 .carousel-item .gallery-img {
     height: 250px !important;
   }
 }
@@ -708,7 +708,7 @@ cheers</p>
 
 
 <div class="gallery-wrapper" 
-     data-gallery-id="gallery-1797231466-548190066"
+     data-gallery-id="gallery-1797231869-357095646"
      data-autoplay="false"
      data-interval="5000"
      data-controls="true"
@@ -718,7 +718,7 @@ cheers</p>
 
 <style>
  
-#gallery-1797231466-548190066 .carousel-item .gallery-img {
+#gallery-1797231869-357095646 .carousel-item .gallery-img {
   height: 400px !important;
   width: 100% !important;
   object-fit: cover !important;
@@ -726,11 +726,11 @@ cheers</p>
   display: block !important;
 }
 
-#gallery-1797231466-548190066 .carousel-item {
+#gallery-1797231869-357095646 .carousel-item {
   height: auto;
 }
 
-#gallery-1797231466-548190066 .carousel-item .figure {
+#gallery-1797231869-357095646 .carousel-item .figure {
   margin: 0;
   width: 100%;
   display: flex;
@@ -739,11 +739,11 @@ cheers</p>
   text-align: center;
 }
 
-#gallery-1797231466-548190066 .carousel-item .figure .gallery-img {
+#gallery-1797231869-357095646 .carousel-item .figure .gallery-img {
   width: 100% !important;
 }
 
-#gallery-1797231466-548190066 .carousel-item .figure .figure-caption {
+#gallery-1797231869-357095646 .carousel-item .figure .figure-caption {
   position: absolute;
   bottom: 1rem;
   left: 50%;
@@ -752,13 +752,13 @@ cheers</p>
 }
 
 @media (max-width: 768px) {
-  #gallery-1797231466-548190066 .carousel-item .gallery-img {
+  #gallery-1797231869-357095646 .carousel-item .gallery-img {
     height: 300px !important;
   }
 }
 
 @media (max-width: 576px) {
-  #gallery-1797231466-548190066 .carousel-item .gallery-img {
+  #gallery-1797231869-357095646 .carousel-item .gallery-img {
     height: 250px !important;
   }
 }
