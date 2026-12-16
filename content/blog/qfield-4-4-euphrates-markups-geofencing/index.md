@@ -2,7 +2,7 @@
 title: 'QField 4.4 “Euphrates”: Mark this release, it’s a great one'
 date: '2026-12-15T00:07:00'
 author: 'Mathieu'
-description: "A new version of QField has made its way just in time for the holidays. This one is packed with new features, including long requested improvements and functionalities that open doors to fresh possibilities while in the field."
+description: "A new version of QField has made its way into app stores just in time for the holidays. This one is packed with new features, including some long requested improvements and functionality that open doors to fresh possibilities while in the field."
 categories:
   - releases
   - highlights
@@ -15,7 +15,7 @@ draft: false
 
 ---
 
-A new version of QField has made its way just in time for the holidays. This one is packed with new features, including long requested improvements and functionalities that open doors to fresh possibilities while in the field.
+A new version of QField has made its way into app stores just in time for the holidays. This one is packed with new features, including some long requested improvements and functionality that open doors to fresh possibilities while in the field.
 
 ## Main highlights
 
@@ -23,15 +23,15 @@ A new version of QField has made its way just in time for the holidays. This one
 
 ### Markups
 
-The star of this release is a **new markup framework allowing users to doodle lines, polygons, and points on top of the map** canvas. These project-bound sketches – called markups in QField – are georeferenced, come with an editable description field, and are always available including on read-only projects and standalone datasets.
+The star of this release is a new **new markup framework allowing users to doodle lines, polygons, and points on top of the map** canvas. These project-bound sketches – called markups in QField – are georeferenced, come with an editable description field, and are always available including on read-only projects and standalone datasets.
 
-Individual markups are regrouped within collections managed in the side dashboard right above the layers tree. They have visibility toggles and can be exported to GeoJSON. To know more about this functionality, head over to [the relevant documentation page](https://docs.qfield.org/fieldwork/data-collection/markups/).
+Individual markups are regrouped within collections managed in the side dashboard right above the layers tree. They can be toggled on and off and exported to GeoJSON. To know more about this functionality, head over to [the relevant documentation page](https://docs.qfield.org/fieldwork/data-collection/markups/).
 
 ### Boosted geofencing
 
-Next up in our queue of new functionalities are two improvements to the preexisting geofencing feature.
+Next up in our queue are two improvements to the preexisting geofencing feature.
 
-On top of the haptic feedback **when trespassing into a prohibited area, audio alerts are now available in the form of a simple alarm sound or an informative speech-driven narrative** relying on the prohibited area’s display name. Both auditory and haptic feedback can be toggled when preparing projects in QGIS through the QFieldSync plugin.
+On top of the haptic feedback **when trespassing into a prohibited area, audio alerts are now available in the form of a simple alarm sound or an informative speech-driven narrative** relying on the prohibited area’s display name. Both auditory and haptic feedback can be toggled when users and/or administrators are preparing projects in QGIS through the QFieldSync plugin.
 
 ![](qfield-geofencing-settings.webp)
 
@@ -41,17 +41,17 @@ In addition, users are now able to **filter the geofencing areas layer allowing 
 
 As part of this new version, a ton of energy was poured into improving QFieldCloud attachments upload experience. On top of a number of stability and reliability improvements committed, **users are now able to stay on top of their uploads through a brand new attachments history popup** within the cloud project panel. The popup provides crucial logs of pending and processed uploads with success indicators.
 
-Furthermore, the **project folder view is now attaching badges to items reflecting the synchronization status** of your images, generated layout PDFs, markup collections, and more. It’s never been easier to spot content that has yet to be uploaded to QFieldCloud.
+Furthermore, the **project folder view now attaches badges to items reflecting the synchronization status** of project images, generated layout PDFs, markup collections, and more. It’s never been easier to spot content that has yet to be uploaded to QFieldCloud.
 
 ![](qfieldcloud-attachments-upload-improvements.webp)
 
-Ever made a feature edit you immediately regretted? We’ve got you covered with this new version. Users can now **revert individual local changes made to a cloud project prior to uploading their work and efforts back to QFieldCloud**.
+Ever made a feature edit you immediately regretted? We’ve got you covered with this new version. You can now **revert individual local changes made to a cloud project before uploading** your work back to QFieldCloud.
 
-Lastly, a new in-app sign up experience has simplified the registration process. If you have not yet tried QFieldCloud, it’s never been easier to [get your free community subscription](https://app.qfield.cloud/)!
+Lastly, a new in-app sign up experience has simplified the registration process. If you have not yet tried QFieldCloud, it’s never been easier to [get your free community account](https://app.qfield.cloud/)!
 
 ### Digitizing panel and feature form improvements
 
-This next feature has long been on the wish list of many QField users: a **new digitizing panel** appears when in digitizing mode **keeping users informed of the active layer’s name and geometry type while allowing for quickly changing the layer** (or markup collection!) through its combo box. This notable user experience improvement is expected to be a crowd-pleaser for newcomers and veterans alike.
+Many users have asked for this one: **when starting digitizing, a new panel now shows the name and geometry type of the layer** (or markup collection!) being worked on. Users can easily switch to another layer via its drop-down combo box. Newcomers and longtime users will both find it easier to use.
 
 ![](qfield-digitizing-layer-panel.webp)
 
