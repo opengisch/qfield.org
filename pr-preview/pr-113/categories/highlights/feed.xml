@@ -22,28 +22,28 @@
       
       
       <media:content url="https://qfield.org/pr-preview/pr-113/blog/2026/12/15/qfield-4.4-euphrates-mark-this-release-its-a-great-one/qfield-44-splash.webp" medium="image" />
-      <description>A new version of QField has made its way just in time for the holidays. This one is packed with new features, including long requested improvements and functionalities that open doors to fresh possibilities while in the field.</description>
-      <content:encoded><![CDATA[<p>A new version of QField has made its way just in time for the holidays. This one is packed with new features, including long requested improvements and functionalities that open doors to fresh possibilities while in the field.</p>
+      <description>A new version of QField has made its way into app stores just in time for the holidays. This one is packed with new features, including some long requested improvements and functionality that open doors to fresh possibilities while in the field.</description>
+      <content:encoded><![CDATA[<p>A new version of QField has made its way into app stores just in time for the holidays. This one is packed with new features, including some long requested improvements and functionality that open doors to fresh possibilities while in the field.</p>
 <h2 id="main-highlights">Main highlights</h2>
 <p><img src="/pr-preview/pr-113/blog/2026/12/15/qfield-4.4-euphrates-mark-this-release-its-a-great-one/qfield-44-splash.webp" alt=""></p>
 <h3 id="markups">Markups</h3>
-<p>The star of this release is a <strong>new markup framework allowing users to doodle lines, polygons, and points on top of the map</strong> canvas. These project-bound sketches – called markups in QField – are georeferenced, come with an editable description field, and are always available including on read-only projects and standalone datasets.</p>
-<p>Individual markups are regrouped within collections managed in the side dashboard right above the layers tree. They have visibility toggles and can be exported to GeoJSON. To know more about this functionality, head over to <a href="https://docs.qfield.org/fieldwork/data-collection/markups/" target="_blank" rel="noopener">the relevant documentation page</a>
+<p>The star of this release is a new <strong>new markup framework allowing users to doodle lines, polygons, and points on top of the map</strong> canvas. These project-bound sketches – called markups in QField – are georeferenced, come with an editable description field, and are always available including on read-only projects and standalone datasets.</p>
+<p>Individual markups are regrouped within collections managed in the side dashboard right above the layers tree. They can be toggled on and off and exported to GeoJSON. To know more about this functionality, head over to <a href="https://docs.qfield.org/fieldwork/data-collection/markups/" target="_blank" rel="noopener">the relevant documentation page</a>
 .</p>
 <h3 id="boosted-geofencing">Boosted geofencing</h3>
-<p>Next up in our queue of new functionalities are two improvements to the preexisting geofencing feature.</p>
-<p>On top of the haptic feedback <strong>when trespassing into a prohibited area, audio alerts are now available in the form of a simple alarm sound or an informative speech-driven narrative</strong> relying on the prohibited area’s display name. Both auditory and haptic feedback can be toggled when preparing projects in QGIS through the QFieldSync plugin.</p>
+<p>Next up in our queue are two improvements to the preexisting geofencing feature.</p>
+<p>On top of the haptic feedback <strong>when trespassing into a prohibited area, audio alerts are now available in the form of a simple alarm sound or an informative speech-driven narrative</strong> relying on the prohibited area’s display name. Both auditory and haptic feedback can be toggled when users and/or administrators are preparing projects in QGIS through the QFieldSync plugin.</p>
 <p><img src="/pr-preview/pr-113/blog/2026/12/15/qfield-4.4-euphrates-mark-this-release-its-a-great-one/qfield-geofencing-settings.webp" alt=""></p>
 <p>In addition, users are now able to <strong>filter the geofencing areas layer allowing for context-driven prohibitions</strong>. This feature comes in super handy when using QField app-wide configurable variables or QFieldCloud details such as @cloud_username and [the brand new] @cloud_teams variables.</p>
 <h3 id="qfieldcloud-enhancements">QFieldCloud enhancements</h3>
 <p>As part of this new version, a ton of energy was poured into improving QFieldCloud attachments upload experience. On top of a number of stability and reliability improvements committed, <strong>users are now able to stay on top of their uploads through a brand new attachments history popup</strong> within the cloud project panel. The popup provides crucial logs of pending and processed uploads with success indicators.</p>
-<p>Furthermore, the <strong>project folder view is now attaching badges to items reflecting the synchronization status</strong> of your images, generated layout PDFs, markup collections, and more. It’s never been easier to spot content that has yet to be uploaded to QFieldCloud.</p>
+<p>Furthermore, the <strong>project folder view now attaches badges to items reflecting the synchronization status</strong> of project images, generated layout PDFs, markup collections, and more. It’s never been easier to spot content that has yet to be uploaded to QFieldCloud.</p>
 <p><img src="/pr-preview/pr-113/blog/2026/12/15/qfield-4.4-euphrates-mark-this-release-its-a-great-one/qfieldcloud-attachments-upload-improvements.webp" alt=""></p>
-<p>Ever made a feature edit you immediately regretted? We’ve got you covered with this new version. Users can now <strong>revert individual local changes made to a cloud project prior to uploading their work and efforts back to QFieldCloud</strong>.</p>
-<p>Lastly, a new in-app sign up experience has simplified the registration process. If you have not yet tried QFieldCloud, it’s never been easier to <a href="https://app.qfield.cloud/" target="_blank" rel="noopener">get your free community subscription</a>
+<p>Ever made a feature edit you immediately regretted? We’ve got you covered with this new version. You can now <strong>revert individual local changes made to a cloud project before uploading</strong> your work back to QFieldCloud.</p>
+<p>Lastly, a new in-app sign up experience has simplified the registration process. If you have not yet tried QFieldCloud, it’s never been easier to <a href="https://app.qfield.cloud/" target="_blank" rel="noopener">get your free community account</a>
 !</p>
 <h3 id="digitizing-panel-and-feature-form-improvements">Digitizing panel and feature form improvements</h3>
-<p>This next feature has long been on the wish list of many QField users: a <strong>new digitizing panel</strong> appears when in digitizing mode <strong>keeping users informed of the active layer’s name and geometry type while allowing for quickly changing the layer</strong> (or markup collection!) through its combo box. This notable user experience improvement is expected to be a crowd-pleaser for newcomers and veterans alike.</p>
+<p>Many users have asked for this one: <strong>when starting digitizing, a new panel now shows the name and geometry type of the layer</strong> (or markup collection!) being worked on. Users can easily switch to another layer via its drop-down combo box. Newcomers and longtime users will both find it easier to use.</p>
 <p><img src="/pr-preview/pr-113/blog/2026/12/15/qfield-4.4-euphrates-mark-this-release-its-a-great-one/qfield-digitizing-layer-panel.webp" alt=""></p>
 <p>Onto the feature form, this version offers an array of improvements and interoperability with QGIS including:</p>
 <ul>
@@ -1311,7 +1311,7 @@ Want to know more about the idea of community-driven open-source projects and th
 
 
 <div class="gallery-wrapper" 
-     data-gallery-id="gallery-1797231864-356493090"
+     data-gallery-id="gallery-1797416490-186520091"
      data-autoplay="false"
      data-interval="5000"
      data-controls="true"
@@ -1357,7 +1357,7 @@ Want to know more about the idea of community-driven open-source projects and th
 
 <style>
  
-#gallery-1797231864-356493090 .carousel-item .gallery-img {
+#gallery-1797416490-186520091 .carousel-item .gallery-img {
   height: 400px !important;
   width: 100% !important;
   object-fit: cover !important;
@@ -1365,11 +1365,11 @@ Want to know more about the idea of community-driven open-source projects and th
   display: block !important;
 }
 
-#gallery-1797231864-356493090 .carousel-item {
+#gallery-1797416490-186520091 .carousel-item {
   height: auto;
 }
 
-#gallery-1797231864-356493090 .carousel-item .figure {
+#gallery-1797416490-186520091 .carousel-item .figure {
   margin: 0;
   width: 100%;
   display: flex;
@@ -1378,11 +1378,11 @@ Want to know more about the idea of community-driven open-source projects and th
   text-align: center;
 }
 
-#gallery-1797231864-356493090 .carousel-item .figure .gallery-img {
+#gallery-1797416490-186520091 .carousel-item .figure .gallery-img {
   width: 100% !important;
 }
 
-#gallery-1797231864-356493090 .carousel-item .figure .figure-caption {
+#gallery-1797416490-186520091 .carousel-item .figure .figure-caption {
   position: absolute;
   bottom: 1rem;
   left: 50%;
@@ -1391,13 +1391,13 @@ Want to know more about the idea of community-driven open-source projects and th
 }
 
 @media (max-width: 768px) {
-  #gallery-1797231864-356493090 .carousel-item .gallery-img {
+  #gallery-1797416490-186520091 .carousel-item .gallery-img {
     height: 300px !important;
   }
 }
 
 @media (max-width: 576px) {
-  #gallery-1797231864-356493090 .carousel-item .gallery-img {
+  #gallery-1797416490-186520091 .carousel-item .gallery-img {
     height: 250px !important;
   }
 }
@@ -1677,7 +1677,7 @@ Cheers</p>
 
 
 <div class="gallery-wrapper" 
-     data-gallery-id="gallery-1797231848-396790954"
+     data-gallery-id="gallery-1797416473-129009639"
      data-autoplay="false"
      data-interval="5000"
      data-controls="true"
@@ -1706,7 +1706,7 @@ Cheers</p>
 
 <style>
  
-#gallery-1797231848-396790954 .carousel-item .gallery-img {
+#gallery-1797416473-129009639 .carousel-item .gallery-img {
   height: 400px !important;
   width: 100% !important;
   object-fit: cover !important;
@@ -1714,11 +1714,11 @@ Cheers</p>
   display: block !important;
 }
 
-#gallery-1797231848-396790954 .carousel-item {
+#gallery-1797416473-129009639 .carousel-item {
   height: auto;
 }
 
-#gallery-1797231848-396790954 .carousel-item .figure {
+#gallery-1797416473-129009639 .carousel-item .figure {
   margin: 0;
   width: 100%;
   display: flex;
@@ -1727,11 +1727,11 @@ Cheers</p>
   text-align: center;
 }
 
-#gallery-1797231848-396790954 .carousel-item .figure .gallery-img {
+#gallery-1797416473-129009639 .carousel-item .figure .gallery-img {
   width: 100% !important;
 }
 
-#gallery-1797231848-396790954 .carousel-item .figure .figure-caption {
+#gallery-1797416473-129009639 .carousel-item .figure .figure-caption {
   position: absolute;
   bottom: 1rem;
   left: 50%;
@@ -1740,13 +1740,13 @@ Cheers</p>
 }
 
 @media (max-width: 768px) {
-  #gallery-1797231848-396790954 .carousel-item .gallery-img {
+  #gallery-1797416473-129009639 .carousel-item .gallery-img {
     height: 300px !important;
   }
 }
 
 @media (max-width: 576px) {
-  #gallery-1797231848-396790954 .carousel-item .gallery-img {
+  #gallery-1797416473-129009639 .carousel-item .gallery-img {
     height: 250px !important;
   }
 }
@@ -1812,7 +1812,7 @@ cheers</p>
 
 
 <div class="gallery-wrapper" 
-     data-gallery-id="gallery-1797231851-329555946"
+     data-gallery-id="gallery-1797416477-204381354"
      data-autoplay="false"
      data-interval="5000"
      data-controls="true"
@@ -1847,7 +1847,7 @@ cheers</p>
 
 <style>
  
-#gallery-1797231851-329555946 .carousel-item .gallery-img {
+#gallery-1797416477-204381354 .carousel-item .gallery-img {
   height: 400px !important;
   width: 100% !important;
   object-fit: cover !important;
@@ -1855,11 +1855,11 @@ cheers</p>
   display: block !important;
 }
 
-#gallery-1797231851-329555946 .carousel-item {
+#gallery-1797416477-204381354 .carousel-item {
   height: auto;
 }
 
-#gallery-1797231851-329555946 .carousel-item .figure {
+#gallery-1797416477-204381354 .carousel-item .figure {
   margin: 0;
   width: 100%;
   display: flex;
@@ -1868,11 +1868,11 @@ cheers</p>
   text-align: center;
 }
 
-#gallery-1797231851-329555946 .carousel-item .figure .gallery-img {
+#gallery-1797416477-204381354 .carousel-item .figure .gallery-img {
   width: 100% !important;
 }
 
-#gallery-1797231851-329555946 .carousel-item .figure .figure-caption {
+#gallery-1797416477-204381354 .carousel-item .figure .figure-caption {
   position: absolute;
   bottom: 1rem;
   left: 50%;
@@ -1881,13 +1881,13 @@ cheers</p>
 }
 
 @media (max-width: 768px) {
-  #gallery-1797231851-329555946 .carousel-item .gallery-img {
+  #gallery-1797416477-204381354 .carousel-item .gallery-img {
     height: 300px !important;
   }
 }
 
 @media (max-width: 576px) {
-  #gallery-1797231851-329555946 .carousel-item .gallery-img {
+  #gallery-1797416477-204381354 .carousel-item .gallery-img {
     height: 250px !important;
   }
 }
@@ -1908,7 +1908,7 @@ cheers</p>
 
 
 <div class="gallery-wrapper" 
-     data-gallery-id="gallery-1797231854-134171179"
+     data-gallery-id="gallery-1797416480-609866684"
      data-autoplay="false"
      data-interval="5000"
      data-controls="true"
@@ -1946,7 +1946,7 @@ cheers</p>
 
 <style>
  
-#gallery-1797231854-134171179 .carousel-item .gallery-img {
+#gallery-1797416480-609866684 .carousel-item .gallery-img {
   height: 400px !important;
   width: 100% !important;
   object-fit: cover !important;
@@ -1954,11 +1954,11 @@ cheers</p>
   display: block !important;
 }
 
-#gallery-1797231854-134171179 .carousel-item {
+#gallery-1797416480-609866684 .carousel-item {
   height: auto;
 }
 
-#gallery-1797231854-134171179 .carousel-item .figure {
+#gallery-1797416480-609866684 .carousel-item .figure {
   margin: 0;
   width: 100%;
   display: flex;
@@ -1967,11 +1967,11 @@ cheers</p>
   text-align: center;
 }
 
-#gallery-1797231854-134171179 .carousel-item .figure .gallery-img {
+#gallery-1797416480-609866684 .carousel-item .figure .gallery-img {
   width: 100% !important;
 }
 
-#gallery-1797231854-134171179 .carousel-item .figure .figure-caption {
+#gallery-1797416480-609866684 .carousel-item .figure .figure-caption {
   position: absolute;
   bottom: 1rem;
   left: 50%;
@@ -1980,13 +1980,13 @@ cheers</p>
 }
 
 @media (max-width: 768px) {
-  #gallery-1797231854-134171179 .carousel-item .gallery-img {
+  #gallery-1797416480-609866684 .carousel-item .gallery-img {
     height: 300px !important;
   }
 }
 
 @media (max-width: 576px) {
-  #gallery-1797231854-134171179 .carousel-item .gallery-img {
+  #gallery-1797416480-609866684 .carousel-item .gallery-img {
     height: 250px !important;
   }
 }
@@ -2260,7 +2260,7 @@ Do you need help setting up complex forms? Don&rsquo;t hesitate to <a href="/pr-
 
 
 <div class="gallery-wrapper" 
-     data-gallery-id="gallery-1797231875-395681520"
+     data-gallery-id="gallery-1797416501-361354042"
      data-autoplay="false"
      data-interval="5000"
      data-controls="true"
@@ -2282,7 +2282,7 @@ Do you need help setting up complex forms? Don&rsquo;t hesitate to <a href="/pr-
 
 <style>
  
-#gallery-1797231875-395681520 .carousel-item .gallery-img {
+#gallery-1797416501-361354042 .carousel-item .gallery-img {
   height: 400px !important;
   width: 100% !important;
   object-fit: cover !important;
@@ -2290,11 +2290,11 @@ Do you need help setting up complex forms? Don&rsquo;t hesitate to <a href="/pr-
   display: block !important;
 }
 
-#gallery-1797231875-395681520 .carousel-item {
+#gallery-1797416501-361354042 .carousel-item {
   height: auto;
 }
 
-#gallery-1797231875-395681520 .carousel-item .figure {
+#gallery-1797416501-361354042 .carousel-item .figure {
   margin: 0;
   width: 100%;
   display: flex;
@@ -2303,11 +2303,11 @@ Do you need help setting up complex forms? Don&rsquo;t hesitate to <a href="/pr-
   text-align: center;
 }
 
-#gallery-1797231875-395681520 .carousel-item .figure .gallery-img {
+#gallery-1797416501-361354042 .carousel-item .figure .gallery-img {
   width: 100% !important;
 }
 
-#gallery-1797231875-395681520 .carousel-item .figure .figure-caption {
+#gallery-1797416501-361354042 .carousel-item .figure .figure-caption {
   position: absolute;
   bottom: 1rem;
   left: 50%;
@@ -2316,13 +2316,13 @@ Do you need help setting up complex forms? Don&rsquo;t hesitate to <a href="/pr-
 }
 
 @media (max-width: 768px) {
-  #gallery-1797231875-395681520 .carousel-item .gallery-img {
+  #gallery-1797416501-361354042 .carousel-item .gallery-img {
     height: 300px !important;
   }
 }
 
 @media (max-width: 576px) {
-  #gallery-1797231875-395681520 .carousel-item .gallery-img {
+  #gallery-1797416501-361354042 .carousel-item .gallery-img {
     height: 250px !important;
   }
 }
@@ -2463,7 +2463,7 @@ Do you need help setting up complex forms? Don&rsquo;t hesitate to <a href="/pr-
 
 
 <div class="gallery-wrapper" 
-     data-gallery-id="gallery-1797231870-973335036"
+     data-gallery-id="gallery-1797416496-229005961"
      data-autoplay="false"
      data-interval="5000"
      data-controls="true"
@@ -2492,7 +2492,7 @@ Do you need help setting up complex forms? Don&rsquo;t hesitate to <a href="/pr-
 
 <style>
  
-#gallery-1797231870-973335036 .carousel-item .gallery-img {
+#gallery-1797416496-229005961 .carousel-item .gallery-img {
   height: 400px !important;
   width: 100% !important;
   object-fit: cover !important;
@@ -2500,11 +2500,11 @@ Do you need help setting up complex forms? Don&rsquo;t hesitate to <a href="/pr-
   display: block !important;
 }
 
-#gallery-1797231870-973335036 .carousel-item {
+#gallery-1797416496-229005961 .carousel-item {
   height: auto;
 }
 
-#gallery-1797231870-973335036 .carousel-item .figure {
+#gallery-1797416496-229005961 .carousel-item .figure {
   margin: 0;
   width: 100%;
   display: flex;
@@ -2513,11 +2513,11 @@ Do you need help setting up complex forms? Don&rsquo;t hesitate to <a href="/pr-
   text-align: center;
 }
 
-#gallery-1797231870-973335036 .carousel-item .figure .gallery-img {
+#gallery-1797416496-229005961 .carousel-item .figure .gallery-img {
   width: 100% !important;
 }
 
-#gallery-1797231870-973335036 .carousel-item .figure .figure-caption {
+#gallery-1797416496-229005961 .carousel-item .figure .figure-caption {
   position: absolute;
   bottom: 1rem;
   left: 50%;
@@ -2526,13 +2526,13 @@ Do you need help setting up complex forms? Don&rsquo;t hesitate to <a href="/pr-
 }
 
 @media (max-width: 768px) {
-  #gallery-1797231870-973335036 .carousel-item .gallery-img {
+  #gallery-1797416496-229005961 .carousel-item .gallery-img {
     height: 300px !important;
   }
 }
 
 @media (max-width: 576px) {
-  #gallery-1797231870-973335036 .carousel-item .gallery-img {
+  #gallery-1797416496-229005961 .carousel-item .gallery-img {
     height: 250px !important;
   }
 }
