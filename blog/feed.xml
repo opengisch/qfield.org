@@ -1,4 +1,47 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>QField Blog on QField - Efficient field work built for QGIS</title><link>https://qfield.org/blog/</link><description>Recent content in QField Blog on QField - Efficient field work built for QGIS</description><generator>Hugo</generator><language>en-US</language><atom:link href="https://qfield.org/blog/feed.xml" rel="self" type="application/rss+xml"/><item><title>QField 4.3 “Danube”: Summer of stability</title><link>https://qfield.org/blog/2026/09/08/qfield-4.3-danube-summer-of-stability/</link><pubDate>Tue, 08 Sep 2026 00:02:00 +0000</pubDate><guid>https://qfield.org/blog/2026/09/08/qfield-4.3-danube-summer-of-stability/</guid><media:content url="https://qfield.org/blog/2026/09/08/qfield-4.3-danube-summer-of-stability/splash43.webp" medium="image"/><description>The next version of QField is here. While this time of the year is a well-deserved holiday period for many, we’ve dedicated ourselves to improving the stability and refining of your favorite field mapping tool. We’re calling this effort the “summer of stability”, a sprint we will undertake on a yearly basis. But there are plenty of improvements to cover, so let’s go over them.</description><content:encoded><![CDATA[<p>The next version of QField is here. While this time of the year is a well-deserved holiday period for many, we’ve dedicated ourselves to improving the stability and refining of your favorite field mapping tool.</p>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>QField Blog on QField - Efficient field work built for QGIS</title><link>https://qfield.org/blog/</link><description>Recent content in QField Blog on QField - Efficient field work built for QGIS</description><generator>Hugo</generator><language>en-US</language><atom:link href="https://qfield.org/blog/feed.xml" rel="self" type="application/rss+xml"/><item><title>QField 4.4 “Euphrates”: Mark this release, it’s a great one</title><link>https://qfield.org/blog/2026/12/17/qfield-4.4-euphrates-mark-this-release-its-a-great-one/</link><pubDate>Thu, 17 Dec 2026 00:07:00 +0000</pubDate><guid>https://qfield.org/blog/2026/12/17/qfield-4.4-euphrates-mark-this-release-its-a-great-one/</guid><media:content url="https://qfield.org/blog/2026/12/17/qfield-4.4-euphrates-mark-this-release-its-a-great-one/qfield-44-splash.webp" medium="image"/><description>A new version of QField has made its way into app stores just in time for the holidays. This one is packed with new features, including some long requested improvements and functionality that open doors to fresh possibilities while in the field.</description><content:encoded><![CDATA[<p>A new version of QField has made its way into app stores just in time for the holidays. This one is packed with new features, including some long requested improvements and functionality that open doors to fresh possibilities while in the field.</p>
+<h2 id="main-highlights">Main highlights</h2>
+<p><img src="/blog/2026/12/17/qfield-4.4-euphrates-mark-this-release-its-a-great-one/qfield-44-splash.webp" alt=""></p>
+<h3 id="markups">Markups</h3>
+<p>The star of this release is a new <strong>new markup framework allowing users to doodle lines, polygons, and points on top of the map</strong> canvas. These project-bound sketches – called markups in QField – are georeferenced, come with an editable description field, and are always available including on read-only projects and standalone datasets.</p>
+<p>Individual markups are regrouped within collections managed in the side dashboard right above the layers tree. They can be toggled on and off and exported to GeoJSON. To know more about this functionality, head over to <a href="https://docs.qfield.org/fieldwork/data-collection/markups/" target="_blank" rel="noopener">the relevant documentation page</a>
+.</p>
+<h3 id="boosted-geofencing">Boosted geofencing</h3>
+<p>Next up in our queue are two improvements to the preexisting geofencing feature.</p>
+<p>On top of the haptic feedback <strong>when trespassing into a prohibited area, audio alerts are now available in the form of a simple alarm sound or an informative speech-driven narrative</strong> relying on the prohibited area’s display name. Both auditory and haptic feedback can be toggled when users and/or administrators are preparing projects in QGIS through the QFieldSync plugin.</p>
+<p><img src="/blog/2026/12/17/qfield-4.4-euphrates-mark-this-release-its-a-great-one/qfield-geofencing-settings.webp" alt=""></p>
+<p>In addition, users are now able to <strong>filter the geofencing areas layer allowing for context-driven prohibitions</strong>. This feature comes in super handy when using QField app-wide configurable variables or QFieldCloud details such as @cloud_username and [the brand new] @cloud_teams variables.</p>
+<h3 id="qfieldcloud-enhancements">QFieldCloud enhancements</h3>
+<p>As part of this new version, a ton of energy was poured into improving QFieldCloud attachments upload experience. On top of a number of stability and reliability improvements committed, <strong>users are now able to stay on top of their uploads through a brand new attachments history popup</strong> within the cloud project panel. The popup provides crucial logs of pending and processed uploads with success indicators.</p>
+<p>Furthermore, the <strong>project folder view now attaches badges to items reflecting the synchronization status</strong> of project images, generated layout PDFs, markup collections, and more. It’s never been easier to spot content that has yet to be uploaded to QFieldCloud.</p>
+<p><img src="/blog/2026/12/17/qfield-4.4-euphrates-mark-this-release-its-a-great-one/qfieldcloud-attachments-upload-improvements.webp" alt=""></p>
+<p>Ever made a feature edit you immediately regretted? We’ve got you covered with this new version. You can now <strong>revert individual local changes made to a cloud project before uploading</strong> your work back to QFieldCloud.</p>
+<p>Lastly, a new in-app sign up experience has simplified the registration process. If you have not yet tried QFieldCloud, it’s never been easier to <a href="https://app.qfield.cloud/" target="_blank" rel="noopener">get your free community account</a>
+!</p>
+<h3 id="digitizing-panel-and-feature-form-improvements">Digitizing panel and feature form improvements</h3>
+<p>Many users have asked for this one: <strong>when starting digitizing, a new panel now shows the name and geometry type of the layer</strong> (or markup collection!) being worked on. Users can easily switch to another layer via its drop-down combo box. Newcomers and longtime users will both find it easier to use.</p>
+<p><img src="/blog/2026/12/17/qfield-4.4-euphrates-mark-this-release-its-a-great-one/qfield-digitizing-layer-panel.webp" alt=""></p>
+<p>Onto the feature form, this version offers an array of improvements and interoperability with QGIS including:</p>
+<ul>
+<li>Support for the <strong>unique value editor widget</strong> and the <strong>range editor widget’s dial mode</strong> as well as <strong>user-configurable color editor widget</strong> via the project colors presets;</li>
+<li>Support for <strong>dynamic virtual field values while editing</strong>, taking into account individual attribute value changes;</li>
+<li>Support for <strong>restraining the accepted file types – images, videos, audio clips, and other files – for attachment editor widgets</strong>.</li>
+<li>Support for <strong>generating positioning subtitles while recording video clips</strong> through attachment editor widgets.</li>
+</ul>
+<h3 id="of-course-theres-more">Of course, there’s more</h3>
+<p>This development cycle has received so many new features it was honestly hard to narrow things down to a few key highlights. Let’s go through a few more items:</p>
+<ul>
+<li>The <strong>3D map view has gained support for conducting measurements</strong> through the dedicated measurement tool and can now <strong>jump to a specific coordinate via the search bar</strong>;</li>
+<li>Frequent travelers will enjoy <strong>new NTRIP settings profiles</strong> making it easy to switch between servers;</li>
+<li>The <strong>QR code scanner now supports the presence of multiple codes within the same captured frame</strong> and allows for users to pick the right code; and</li>
+<li>Ongoing tracking sessions will adopt the color of the associated vector layer symbol.</li>
+</ul>
+<p>As always, make sure you <a href="https://github.com/opengisch/QField/releases/tag/v4.4.0" target="_blank" rel="noopener">read the full changelog</a>
+ to keep on top of everything else we’ve not covered here.</p>
+<h2 id="euphrates-release-name">“Euphrates” release name</h2>
+<p>The Euphrates is the longest river in Western Asia, running some 2,800 km from the Turkish highlands through Syria and Iraq to the sea. Dams and irrigation schemes along its course have changed it in ways that are still being measured: reservoirs lose water to evaporation, salinity has risen in Iraq, and the Mesopotamian Marshes and species like the endangered Euphrates softshell turtle are under pressure. Climate change adds to it, and in 2021 Iraq&rsquo;s Ministry of Water Resources warned that the river could dry out by 2040. The rising reservoirs have also flooded archaeological sites from Zeugma to Jerf el Ahmar, many of them documented in international salvage campaigns just before they went under water.</p>
+<p>At OPENGIS.ch, we see the Euphrates as a reminder that understanding a river shared by multiple countries, and everything it holds, starts with careful documentation on the ground, often in places that are remote or sensitive. That is what QField is built for.</p>
+<p>Happy field mapping!</p>
+]]></content:encoded><category domain="categories">releases</category><category domain="categories">highlights</category><category domain="tags">qfield</category><category domain="tags">qgis.org</category></item><item><title>QField 4.3 “Danube”: Summer of stability</title><link>https://qfield.org/blog/2026/09/08/qfield-4.3-danube-summer-of-stability/</link><pubDate>Tue, 08 Sep 2026 00:02:00 +0000</pubDate><guid>https://qfield.org/blog/2026/09/08/qfield-4.3-danube-summer-of-stability/</guid><media:content url="https://qfield.org/blog/2026/09/08/qfield-4.3-danube-summer-of-stability/splash43.webp" medium="image"/><description>The next version of QField is here. While this time of the year is a well-deserved holiday period for many, we’ve dedicated ourselves to improving the stability and refining of your favorite field mapping tool. We’re calling this effort the “summer of stability”, a sprint we will undertake on a yearly basis. But there are plenty of improvements to cover, so let’s go over them.</description><content:encoded><![CDATA[<p>The next version of QField is here. While this time of the year is a well-deserved holiday period for many, we’ve dedicated ourselves to improving the stability and refining of your favorite field mapping tool.</p>
 <p>We’re calling this effort the “summer of stability”, a sprint we will undertake on a yearly basis. But there are plenty of improvements to cover, so let’s go over them.</p>
 <h2 id="main-highlights">Main highlights</h2>
 <p><img src="/blog/2026/09/08/qfield-4.3-danube-summer-of-stability/splash43.webp" alt=""></p>
@@ -450,7 +493,7 @@ User Conference 2025 in Norrköping! The event was extremely well organised — 
 
 
 <div class="gallery-wrapper" 
-     data-gallery-id="gallery-1797476524-267915349"
+     data-gallery-id="gallery-1797519506-294100216"
      data-autoplay="false"
      data-interval="5000"
      data-controls="true"
@@ -478,7 +521,7 @@ User Conference 2025 in Norrköping! The event was extremely well organised — 
 
 <style>
  
-#gallery-1797476524-267915349 .carousel-item .gallery-img {
+#gallery-1797519506-294100216 .carousel-item .gallery-img {
   height: 400px !important;
   width: 100% !important;
   object-fit: cover !important;
@@ -486,11 +529,11 @@ User Conference 2025 in Norrköping! The event was extremely well organised — 
   display: block !important;
 }
 
-#gallery-1797476524-267915349 .carousel-item {
+#gallery-1797519506-294100216 .carousel-item {
   height: auto;
 }
 
-#gallery-1797476524-267915349 .carousel-item .figure {
+#gallery-1797519506-294100216 .carousel-item .figure {
   margin: 0;
   width: 100%;
   display: flex;
@@ -499,11 +542,11 @@ User Conference 2025 in Norrköping! The event was extremely well organised — 
   text-align: center;
 }
 
-#gallery-1797476524-267915349 .carousel-item .figure .gallery-img {
+#gallery-1797519506-294100216 .carousel-item .figure .gallery-img {
   width: 100% !important;
 }
 
-#gallery-1797476524-267915349 .carousel-item .figure .figure-caption {
+#gallery-1797519506-294100216 .carousel-item .figure .figure-caption {
   position: absolute;
   bottom: 1rem;
   left: 50%;
@@ -512,13 +555,13 @@ User Conference 2025 in Norrköping! The event was extremely well organised — 
 }
 
 @media (max-width: 768px) {
-  #gallery-1797476524-267915349 .carousel-item .gallery-img {
+  #gallery-1797519506-294100216 .carousel-item .gallery-img {
     height: 300px !important;
   }
 }
 
 @media (max-width: 576px) {
-  #gallery-1797476524-267915349 .carousel-item .gallery-img {
+  #gallery-1797519506-294100216 .carousel-item .gallery-img {
     height: 250px !important;
   }
 }
@@ -569,7 +612,7 @@ I spoke about where we’re headed next, what new features are coming, and how w
 
 
 <div class="gallery-wrapper" 
-     data-gallery-id="gallery-1797476525-573424978"
+     data-gallery-id="gallery-1797519508-314723599"
      data-autoplay="false"
      data-interval="5000"
      data-controls="true"
@@ -597,7 +640,7 @@ I spoke about where we’re headed next, what new features are coming, and how w
 
 <style>
  
-#gallery-1797476525-573424978 .carousel-item .gallery-img {
+#gallery-1797519508-314723599 .carousel-item .gallery-img {
   height: 400px !important;
   width: 100% !important;
   object-fit: cover !important;
@@ -605,11 +648,11 @@ I spoke about where we’re headed next, what new features are coming, and how w
   display: block !important;
 }
 
-#gallery-1797476525-573424978 .carousel-item {
+#gallery-1797519508-314723599 .carousel-item {
   height: auto;
 }
 
-#gallery-1797476525-573424978 .carousel-item .figure {
+#gallery-1797519508-314723599 .carousel-item .figure {
   margin: 0;
   width: 100%;
   display: flex;
@@ -618,11 +661,11 @@ I spoke about where we’re headed next, what new features are coming, and how w
   text-align: center;
 }
 
-#gallery-1797476525-573424978 .carousel-item .figure .gallery-img {
+#gallery-1797519508-314723599 .carousel-item .figure .gallery-img {
   width: 100% !important;
 }
 
-#gallery-1797476525-573424978 .carousel-item .figure .figure-caption {
+#gallery-1797519508-314723599 .carousel-item .figure .figure-caption {
   position: absolute;
   bottom: 1rem;
   left: 50%;
@@ -631,13 +674,13 @@ I spoke about where we’re headed next, what new features are coming, and how w
 }
 
 @media (max-width: 768px) {
-  #gallery-1797476525-573424978 .carousel-item .gallery-img {
+  #gallery-1797519508-314723599 .carousel-item .gallery-img {
     height: 300px !important;
   }
 }
 
 @media (max-width: 576px) {
-  #gallery-1797476525-573424978 .carousel-item .gallery-img {
+  #gallery-1797519508-314723599 .carousel-item .gallery-img {
     height: 250px !important;
   }
 }
@@ -656,7 +699,7 @@ Definitely not our last one. 💚</p>
 
 
 <div class="gallery-wrapper" 
-     data-gallery-id="gallery-1797476527-330864347"
+     data-gallery-id="gallery-1797519510-126795413"
      data-autoplay="false"
      data-interval="5000"
      data-controls="true"
@@ -684,7 +727,7 @@ Definitely not our last one. 💚</p>
 
 <style>
  
-#gallery-1797476527-330864347 .carousel-item .gallery-img {
+#gallery-1797519510-126795413 .carousel-item .gallery-img {
   height: 400px !important;
   width: 100% !important;
   object-fit: cover !important;
@@ -692,11 +735,11 @@ Definitely not our last one. 💚</p>
   display: block !important;
 }
 
-#gallery-1797476527-330864347 .carousel-item {
+#gallery-1797519510-126795413 .carousel-item {
   height: auto;
 }
 
-#gallery-1797476527-330864347 .carousel-item .figure {
+#gallery-1797519510-126795413 .carousel-item .figure {
   margin: 0;
   width: 100%;
   display: flex;
@@ -705,11 +748,11 @@ Definitely not our last one. 💚</p>
   text-align: center;
 }
 
-#gallery-1797476527-330864347 .carousel-item .figure .gallery-img {
+#gallery-1797519510-126795413 .carousel-item .figure .gallery-img {
   width: 100% !important;
 }
 
-#gallery-1797476527-330864347 .carousel-item .figure .figure-caption {
+#gallery-1797519510-126795413 .carousel-item .figure .figure-caption {
   position: absolute;
   bottom: 1rem;
   left: 50%;
@@ -718,13 +761,13 @@ Definitely not our last one. 💚</p>
 }
 
 @media (max-width: 768px) {
-  #gallery-1797476527-330864347 .carousel-item .gallery-img {
+  #gallery-1797519510-126795413 .carousel-item .gallery-img {
     height: 300px !important;
   }
 }
 
 @media (max-width: 576px) {
-  #gallery-1797476527-330864347 .carousel-item .gallery-img {
+  #gallery-1797519510-126795413 .carousel-item .gallery-img {
     height: 250px !important;
   }
 }
@@ -745,7 +788,7 @@ Definitely not our last one. 💚</p>
 
 
 <div class="gallery-wrapper" 
-     data-gallery-id="gallery-1797476530-499950902"
+     data-gallery-id="gallery-1797519513-487005425"
      data-autoplay="false"
      data-interval="5000"
      data-controls="true"
@@ -773,7 +816,7 @@ Definitely not our last one. 💚</p>
 
 <style>
  
-#gallery-1797476530-499950902 .carousel-item .gallery-img {
+#gallery-1797519513-487005425 .carousel-item .gallery-img {
   height: 400px !important;
   width: 100% !important;
   object-fit: cover !important;
@@ -781,11 +824,11 @@ Definitely not our last one. 💚</p>
   display: block !important;
 }
 
-#gallery-1797476530-499950902 .carousel-item {
+#gallery-1797519513-487005425 .carousel-item {
   height: auto;
 }
 
-#gallery-1797476530-499950902 .carousel-item .figure {
+#gallery-1797519513-487005425 .carousel-item .figure {
   margin: 0;
   width: 100%;
   display: flex;
@@ -794,11 +837,11 @@ Definitely not our last one. 💚</p>
   text-align: center;
 }
 
-#gallery-1797476530-499950902 .carousel-item .figure .gallery-img {
+#gallery-1797519513-487005425 .carousel-item .figure .gallery-img {
   width: 100% !important;
 }
 
-#gallery-1797476530-499950902 .carousel-item .figure .figure-caption {
+#gallery-1797519513-487005425 .carousel-item .figure .figure-caption {
   position: absolute;
   bottom: 1rem;
   left: 50%;
@@ -807,13 +850,13 @@ Definitely not our last one. 💚</p>
 }
 
 @media (max-width: 768px) {
-  #gallery-1797476530-499950902 .carousel-item .gallery-img {
+  #gallery-1797519513-487005425 .carousel-item .gallery-img {
     height: 300px !important;
   }
 }
 
 @media (max-width: 576px) {
-  #gallery-1797476530-499950902 .carousel-item .gallery-img {
+  #gallery-1797519513-487005425 .carousel-item .gallery-img {
     height: 250px !important;
   }
 }
@@ -1811,7 +1854,7 @@ loading="lazy"&gt;&lt;/figure&gt;
 
 
 <div class="gallery-wrapper" 
-     data-gallery-id="gallery-1797476533-502822229"
+     data-gallery-id="gallery-1797519516-900917969"
      data-autoplay="false"
      data-interval="5000"
      data-controls="true"
@@ -1857,7 +1900,7 @@ loading="lazy"&gt;&lt;/figure&gt;
 
 <style>
  
-#gallery-1797476533-502822229 .carousel-item .gallery-img {
+#gallery-1797519516-900917969 .carousel-item .gallery-img {
   height: 400px !important;
   width: 100% !important;
   object-fit: cover !important;
@@ -1865,11 +1908,11 @@ loading="lazy"&gt;&lt;/figure&gt;
   display: block !important;
 }
 
-#gallery-1797476533-502822229 .carousel-item {
+#gallery-1797519516-900917969 .carousel-item {
   height: auto;
 }
 
-#gallery-1797476533-502822229 .carousel-item .figure {
+#gallery-1797519516-900917969 .carousel-item .figure {
   margin: 0;
   width: 100%;
   display: flex;
@@ -1878,11 +1921,11 @@ loading="lazy"&gt;&lt;/figure&gt;
   text-align: center;
 }
 
-#gallery-1797476533-502822229 .carousel-item .figure .gallery-img {
+#gallery-1797519516-900917969 .carousel-item .figure .gallery-img {
   width: 100% !important;
 }
 
-#gallery-1797476533-502822229 .carousel-item .figure .figure-caption {
+#gallery-1797519516-900917969 .carousel-item .figure .figure-caption {
   position: absolute;
   bottom: 1rem;
   left: 50%;
@@ -1891,13 +1934,13 @@ loading="lazy"&gt;&lt;/figure&gt;
 }
 
 @media (max-width: 768px) {
-  #gallery-1797476533-502822229 .carousel-item .gallery-img {
+  #gallery-1797519516-900917969 .carousel-item .gallery-img {
     height: 300px !important;
   }
 }
 
 @media (max-width: 576px) {
-  #gallery-1797476533-502822229 .carousel-item .gallery-img {
+  #gallery-1797519516-900917969 .carousel-item .gallery-img {
     height: 250px !important;
   }
 }
@@ -2236,7 +2279,7 @@ Cheers</p>
 
 
 <div class="gallery-wrapper" 
-     data-gallery-id="gallery-1797476519-518348300"
+     data-gallery-id="gallery-1797519502-462256711"
      data-autoplay="false"
      data-interval="5000"
      data-controls="true"
@@ -2265,7 +2308,7 @@ Cheers</p>
 
 <style>
  
-#gallery-1797476519-518348300 .carousel-item .gallery-img {
+#gallery-1797519502-462256711 .carousel-item .gallery-img {
   height: 400px !important;
   width: 100% !important;
   object-fit: cover !important;
@@ -2273,11 +2316,11 @@ Cheers</p>
   display: block !important;
 }
 
-#gallery-1797476519-518348300 .carousel-item {
+#gallery-1797519502-462256711 .carousel-item {
   height: auto;
 }
 
-#gallery-1797476519-518348300 .carousel-item .figure {
+#gallery-1797519502-462256711 .carousel-item .figure {
   margin: 0;
   width: 100%;
   display: flex;
@@ -2286,11 +2329,11 @@ Cheers</p>
   text-align: center;
 }
 
-#gallery-1797476519-518348300 .carousel-item .figure .gallery-img {
+#gallery-1797519502-462256711 .carousel-item .figure .gallery-img {
   width: 100% !important;
 }
 
-#gallery-1797476519-518348300 .carousel-item .figure .figure-caption {
+#gallery-1797519502-462256711 .carousel-item .figure .figure-caption {
   position: absolute;
   bottom: 1rem;
   left: 50%;
@@ -2299,13 +2342,13 @@ Cheers</p>
 }
 
 @media (max-width: 768px) {
-  #gallery-1797476519-518348300 .carousel-item .gallery-img {
+  #gallery-1797519502-462256711 .carousel-item .gallery-img {
     height: 300px !important;
   }
 }
 
 @media (max-width: 576px) {
-  #gallery-1797476519-518348300 .carousel-item .gallery-img {
+  #gallery-1797519502-462256711 .carousel-item .gallery-img {
     height: 250px !important;
   }
 }
@@ -2371,7 +2414,7 @@ cheers</p>
 
 
 <div class="gallery-wrapper" 
-     data-gallery-id="gallery-1797476521-655352170"
+     data-gallery-id="gallery-1797519504-758954372"
      data-autoplay="false"
      data-interval="5000"
      data-controls="true"
@@ -2406,7 +2449,7 @@ cheers</p>
 
 <style>
  
-#gallery-1797476521-655352170 .carousel-item .gallery-img {
+#gallery-1797519504-758954372 .carousel-item .gallery-img {
   height: 400px !important;
   width: 100% !important;
   object-fit: cover !important;
@@ -2414,11 +2457,11 @@ cheers</p>
   display: block !important;
 }
 
-#gallery-1797476521-655352170 .carousel-item {
+#gallery-1797519504-758954372 .carousel-item {
   height: auto;
 }
 
-#gallery-1797476521-655352170 .carousel-item .figure {
+#gallery-1797519504-758954372 .carousel-item .figure {
   margin: 0;
   width: 100%;
   display: flex;
@@ -2427,11 +2470,11 @@ cheers</p>
   text-align: center;
 }
 
-#gallery-1797476521-655352170 .carousel-item .figure .gallery-img {
+#gallery-1797519504-758954372 .carousel-item .figure .gallery-img {
   width: 100% !important;
 }
 
-#gallery-1797476521-655352170 .carousel-item .figure .figure-caption {
+#gallery-1797519504-758954372 .carousel-item .figure .figure-caption {
   position: absolute;
   bottom: 1rem;
   left: 50%;
@@ -2440,13 +2483,13 @@ cheers</p>
 }
 
 @media (max-width: 768px) {
-  #gallery-1797476521-655352170 .carousel-item .gallery-img {
+  #gallery-1797519504-758954372 .carousel-item .gallery-img {
     height: 300px !important;
   }
 }
 
 @media (max-width: 576px) {
-  #gallery-1797476521-655352170 .carousel-item .gallery-img {
+  #gallery-1797519504-758954372 .carousel-item .gallery-img {
     height: 250px !important;
   }
 }
@@ -2467,7 +2510,7 @@ cheers</p>
 
 
 <div class="gallery-wrapper" 
-     data-gallery-id="gallery-1797476524-548740334"
+     data-gallery-id="gallery-1797519507-843579688"
      data-autoplay="false"
      data-interval="5000"
      data-controls="true"
@@ -2505,7 +2548,7 @@ cheers</p>
 
 <style>
  
-#gallery-1797476524-548740334 .carousel-item .gallery-img {
+#gallery-1797519507-843579688 .carousel-item .gallery-img {
   height: 400px !important;
   width: 100% !important;
   object-fit: cover !important;
@@ -2513,11 +2556,11 @@ cheers</p>
   display: block !important;
 }
 
-#gallery-1797476524-548740334 .carousel-item {
+#gallery-1797519507-843579688 .carousel-item {
   height: auto;
 }
 
-#gallery-1797476524-548740334 .carousel-item .figure {
+#gallery-1797519507-843579688 .carousel-item .figure {
   margin: 0;
   width: 100%;
   display: flex;
@@ -2526,11 +2569,11 @@ cheers</p>
   text-align: center;
 }
 
-#gallery-1797476524-548740334 .carousel-item .figure .gallery-img {
+#gallery-1797519507-843579688 .carousel-item .figure .gallery-img {
   width: 100% !important;
 }
 
-#gallery-1797476524-548740334 .carousel-item .figure .figure-caption {
+#gallery-1797519507-843579688 .carousel-item .figure .figure-caption {
   position: absolute;
   bottom: 1rem;
   left: 50%;
@@ -2539,13 +2582,13 @@ cheers</p>
 }
 
 @media (max-width: 768px) {
-  #gallery-1797476524-548740334 .carousel-item .gallery-img {
+  #gallery-1797519507-843579688 .carousel-item .gallery-img {
     height: 300px !important;
   }
 }
 
 @media (max-width: 576px) {
-  #gallery-1797476524-548740334 .carousel-item .gallery-img {
+  #gallery-1797519507-843579688 .carousel-item .gallery-img {
     height: 250px !important;
   }
 }
@@ -2787,7 +2830,7 @@ Do you need help setting up complex forms? Don&rsquo;t hesitate to <a href="/qgi
 
 
 <div class="gallery-wrapper" 
-     data-gallery-id="gallery-1797476544-713926169"
+     data-gallery-id="gallery-1797519528-15861317"
      data-autoplay="false"
      data-interval="5000"
      data-controls="true"
@@ -2809,7 +2852,7 @@ Do you need help setting up complex forms? Don&rsquo;t hesitate to <a href="/qgi
 
 <style>
  
-#gallery-1797476544-713926169 .carousel-item .gallery-img {
+#gallery-1797519528-15861317 .carousel-item .gallery-img {
   height: 400px !important;
   width: 100% !important;
   object-fit: cover !important;
@@ -2817,11 +2860,11 @@ Do you need help setting up complex forms? Don&rsquo;t hesitate to <a href="/qgi
   display: block !important;
 }
 
-#gallery-1797476544-713926169 .carousel-item {
+#gallery-1797519528-15861317 .carousel-item {
   height: auto;
 }
 
-#gallery-1797476544-713926169 .carousel-item .figure {
+#gallery-1797519528-15861317 .carousel-item .figure {
   margin: 0;
   width: 100%;
   display: flex;
@@ -2830,11 +2873,11 @@ Do you need help setting up complex forms? Don&rsquo;t hesitate to <a href="/qgi
   text-align: center;
 }
 
-#gallery-1797476544-713926169 .carousel-item .figure .gallery-img {
+#gallery-1797519528-15861317 .carousel-item .figure .gallery-img {
   width: 100% !important;
 }
 
-#gallery-1797476544-713926169 .carousel-item .figure .figure-caption {
+#gallery-1797519528-15861317 .carousel-item .figure .figure-caption {
   position: absolute;
   bottom: 1rem;
   left: 50%;
@@ -2843,13 +2886,13 @@ Do you need help setting up complex forms? Don&rsquo;t hesitate to <a href="/qgi
 }
 
 @media (max-width: 768px) {
-  #gallery-1797476544-713926169 .carousel-item .gallery-img {
+  #gallery-1797519528-15861317 .carousel-item .gallery-img {
     height: 300px !important;
   }
 }
 
 @media (max-width: 576px) {
-  #gallery-1797476544-713926169 .carousel-item .gallery-img {
+  #gallery-1797519528-15861317 .carousel-item .gallery-img {
     height: 250px !important;
   }
 }
@@ -3011,7 +3054,7 @@ and quietly releasing &lt;strong&gt;QField 1.3 - Ben Nevis&lt;/strong&gt; we cou
 
 
 <div class="gallery-wrapper" 
-     data-gallery-id="gallery-1797476538-75748889"
+     data-gallery-id="gallery-1797519521-260033416"
      data-autoplay="false"
      data-interval="5000"
      data-controls="true"
@@ -3040,7 +3083,7 @@ and quietly releasing &lt;strong&gt;QField 1.3 - Ben Nevis&lt;/strong&gt; we cou
 
 <style>
  
-#gallery-1797476538-75748889 .carousel-item .gallery-img {
+#gallery-1797519521-260033416 .carousel-item .gallery-img {
   height: 400px !important;
   width: 100% !important;
   object-fit: cover !important;
@@ -3048,11 +3091,11 @@ and quietly releasing &lt;strong&gt;QField 1.3 - Ben Nevis&lt;/strong&gt; we cou
   display: block !important;
 }
 
-#gallery-1797476538-75748889 .carousel-item {
+#gallery-1797519521-260033416 .carousel-item {
   height: auto;
 }
 
-#gallery-1797476538-75748889 .carousel-item .figure {
+#gallery-1797519521-260033416 .carousel-item .figure {
   margin: 0;
   width: 100%;
   display: flex;
@@ -3061,11 +3104,11 @@ and quietly releasing &lt;strong&gt;QField 1.3 - Ben Nevis&lt;/strong&gt; we cou
   text-align: center;
 }
 
-#gallery-1797476538-75748889 .carousel-item .figure .gallery-img {
+#gallery-1797519521-260033416 .carousel-item .figure .gallery-img {
   width: 100% !important;
 }
 
-#gallery-1797476538-75748889 .carousel-item .figure .figure-caption {
+#gallery-1797519521-260033416 .carousel-item .figure .figure-caption {
   position: absolute;
   bottom: 1rem;
   left: 50%;
@@ -3074,13 +3117,13 @@ and quietly releasing &lt;strong&gt;QField 1.3 - Ben Nevis&lt;/strong&gt; we cou
 }
 
 @media (max-width: 768px) {
-  #gallery-1797476538-75748889 .carousel-item .gallery-img {
+  #gallery-1797519521-260033416 .carousel-item .gallery-img {
     height: 300px !important;
   }
 }
 
 @media (max-width: 576px) {
-  #gallery-1797476538-75748889 .carousel-item .gallery-img {
+  #gallery-1797519521-260033416 .carousel-item .gallery-img {
     height: 250px !important;
   }
 }
@@ -3196,7 +3239,7 @@ and &lt;a href="https://twitter.com/QFieldForQGIS" target="_blank" rel="noopener
 worth 550€&lt;/li&gt;
 &lt;/ul&gt;
 &lt;div class="gallery-wrapper"
-data-gallery-id="gallery-1797476544-235600019"
+data-gallery-id="gallery-1797519528-122323909"
 data-autoplay="false"
 data-interval="5000"
 data-controls="true"
@@ -3223,17 +3266,17 @@ loading="lazy"&gt;
 &lt;figcaption class="figure-caption text-center"&gt;Assets management&lt;/figcaption&gt;&lt;/figure&gt;
 &lt;/div&gt;
 &lt;style&gt;
-#gallery-1797476544-235600019 .carousel-item .gallery-img {
+#gallery-1797519528-122323909 .carousel-item .gallery-img {
 height: 400px !important;
 width: 100% !important;
 object-fit: cover !important;
 object-position: center center !important;
 display: block !important;
 }
-#gallery-1797476544-235600019 .carousel-item {
+#gallery-1797519528-122323909 .carousel-item {
 height: auto;
 }
-#gallery-1797476544-235600019 .carousel-item .figure {
+#gallery-1797519528-122323909 .carousel-item .figure {
 margin: 0;
 width: 100%;
 display: flex;
@@ -3241,10 +3284,10 @@ justify-content: center;
 position: relative;
 text-align: center;
 }
-#gallery-1797476544-235600019 .carousel-item .figure .gallery-img {
+#gallery-1797519528-122323909 .carousel-item .figure .gallery-img {
 width: 100% !important;
 }
-#gallery-1797476544-235600019 .carousel-item .figure .figure-caption {
+#gallery-1797519528-122323909 .carousel-item .figure .figure-caption {
 position: absolute;
 bottom: 1rem;
 left: 50%;
@@ -3252,12 +3295,12 @@ transform: translateX(-50%);
 margin: 0;
 }
 @media (max-width: 768px) {
-#gallery-1797476544-235600019 .carousel-item .gallery-img {
+#gallery-1797519528-122323909 .carousel-item .gallery-img {
 height: 300px !important;
 }
 }
 @media (max-width: 576px) {
-#gallery-1797476544-235600019 .carousel-item .gallery-img {
+#gallery-1797519528-122323909 .carousel-item .gallery-img {
 height: 250px !important;
 }
 }
@@ -3287,7 +3330,7 @@ height: 250px !important;
 
 
 <div class="gallery-wrapper" 
-     data-gallery-id="gallery-1797476544-235600019"
+     data-gallery-id="gallery-1797519528-122323909"
      data-autoplay="false"
      data-interval="5000"
      data-controls="true"
@@ -3322,7 +3365,7 @@ height: 250px !important;
 
 <style>
  
-#gallery-1797476544-235600019 .carousel-item .gallery-img {
+#gallery-1797519528-122323909 .carousel-item .gallery-img {
   height: 400px !important;
   width: 100% !important;
   object-fit: cover !important;
@@ -3330,11 +3373,11 @@ height: 250px !important;
   display: block !important;
 }
 
-#gallery-1797476544-235600019 .carousel-item {
+#gallery-1797519528-122323909 .carousel-item {
   height: auto;
 }
 
-#gallery-1797476544-235600019 .carousel-item .figure {
+#gallery-1797519528-122323909 .carousel-item .figure {
   margin: 0;
   width: 100%;
   display: flex;
@@ -3343,11 +3386,11 @@ height: 250px !important;
   text-align: center;
 }
 
-#gallery-1797476544-235600019 .carousel-item .figure .gallery-img {
+#gallery-1797519528-122323909 .carousel-item .figure .gallery-img {
   width: 100% !important;
 }
 
-#gallery-1797476544-235600019 .carousel-item .figure .figure-caption {
+#gallery-1797519528-122323909 .carousel-item .figure .figure-caption {
   position: absolute;
   bottom: 1rem;
   left: 50%;
@@ -3356,13 +3399,13 @@ height: 250px !important;
 }
 
 @media (max-width: 768px) {
-  #gallery-1797476544-235600019 .carousel-item .gallery-img {
+  #gallery-1797519528-122323909 .carousel-item .gallery-img {
     height: 300px !important;
   }
 }
 
 @media (max-width: 576px) {
-  #gallery-1797476544-235600019 .carousel-item .gallery-img {
+  #gallery-1797519528-122323909 .carousel-item .gallery-img {
     height: 250px !important;
   }
 }
@@ -3496,7 +3539,7 @@ Marco Bernasocchi then welcomed everyone and introduced our company. We had thre
 
 
 <div class="gallery-wrapper" 
-     data-gallery-id="gallery-1797476535-320292648"
+     data-gallery-id="gallery-1797519518-68443373"
      data-autoplay="false"
      data-interval="5000"
      data-controls="true"
@@ -3525,7 +3568,7 @@ Marco Bernasocchi then welcomed everyone and introduced our company. We had thre
 
 <style>
  
-#gallery-1797476535-320292648 .carousel-item .gallery-img {
+#gallery-1797519518-68443373 .carousel-item .gallery-img {
   height: 400px !important;
   width: 100% !important;
   object-fit: cover !important;
@@ -3533,11 +3576,11 @@ Marco Bernasocchi then welcomed everyone and introduced our company. We had thre
   display: block !important;
 }
 
-#gallery-1797476535-320292648 .carousel-item {
+#gallery-1797519518-68443373 .carousel-item {
   height: auto;
 }
 
-#gallery-1797476535-320292648 .carousel-item .figure {
+#gallery-1797519518-68443373 .carousel-item .figure {
   margin: 0;
   width: 100%;
   display: flex;
@@ -3546,11 +3589,11 @@ Marco Bernasocchi then welcomed everyone and introduced our company. We had thre
   text-align: center;
 }
 
-#gallery-1797476535-320292648 .carousel-item .figure .gallery-img {
+#gallery-1797519518-68443373 .carousel-item .figure .gallery-img {
   width: 100% !important;
 }
 
-#gallery-1797476535-320292648 .carousel-item .figure .figure-caption {
+#gallery-1797519518-68443373 .carousel-item .figure .figure-caption {
   position: absolute;
   bottom: 1rem;
   left: 50%;
@@ -3559,13 +3602,13 @@ Marco Bernasocchi then welcomed everyone and introduced our company. We had thre
 }
 
 @media (max-width: 768px) {
-  #gallery-1797476535-320292648 .carousel-item .gallery-img {
+  #gallery-1797519518-68443373 .carousel-item .gallery-img {
     height: 300px !important;
   }
 }
 
 @media (max-width: 576px) {
-  #gallery-1797476535-320292648 .carousel-item .gallery-img {
+  #gallery-1797519518-68443373 .carousel-item .gallery-img {
     height: 250px !important;
   }
 }
@@ -3584,7 +3627,7 @@ Marco Bernasocchi then welcomed everyone and introduced our company. We had thre
 
 
 <div class="gallery-wrapper" 
-     data-gallery-id="gallery-1797476535-320967219"
+     data-gallery-id="gallery-1797519518-68848683"
      data-autoplay="false"
      data-interval="5000"
      data-controls="true"
@@ -3675,7 +3718,7 @@ Marco Bernasocchi then welcomed everyone and introduced our company. We had thre
 
 <style>
  
-#gallery-1797476535-320967219 .carousel-item .gallery-img {
+#gallery-1797519518-68848683 .carousel-item .gallery-img {
   height: 400px !important;
   width: 100% !important;
   object-fit: cover !important;
@@ -3683,11 +3726,11 @@ Marco Bernasocchi then welcomed everyone and introduced our company. We had thre
   display: block !important;
 }
 
-#gallery-1797476535-320967219 .carousel-item {
+#gallery-1797519518-68848683 .carousel-item {
   height: auto;
 }
 
-#gallery-1797476535-320967219 .carousel-item .figure {
+#gallery-1797519518-68848683 .carousel-item .figure {
   margin: 0;
   width: 100%;
   display: flex;
@@ -3696,11 +3739,11 @@ Marco Bernasocchi then welcomed everyone and introduced our company. We had thre
   text-align: center;
 }
 
-#gallery-1797476535-320967219 .carousel-item .figure .gallery-img {
+#gallery-1797519518-68848683 .carousel-item .figure .gallery-img {
   width: 100% !important;
 }
 
-#gallery-1797476535-320967219 .carousel-item .figure .figure-caption {
+#gallery-1797519518-68848683 .carousel-item .figure .figure-caption {
   position: absolute;
   bottom: 1rem;
   left: 50%;
@@ -3709,13 +3752,13 @@ Marco Bernasocchi then welcomed everyone and introduced our company. We had thre
 }
 
 @media (max-width: 768px) {
-  #gallery-1797476535-320967219 .carousel-item .gallery-img {
+  #gallery-1797519518-68848683 .carousel-item .gallery-img {
     height: 300px !important;
   }
 }
 
 @media (max-width: 576px) {
-  #gallery-1797476535-320967219 .carousel-item .gallery-img {
+  #gallery-1797519518-68848683 .carousel-item .gallery-img {
     height: 250px !important;
   }
 }
@@ -4178,24 +4221,24 @@ QField is an Open Source project led by OPENGIS.ch LLC, more <a href="/android-g
 Also if you need a specific feature, <a href="/contact/">contact us</a>
  to sponsor its development.</p>
 ]]></content:encoded><category domain="categories">android-qgis</category><category domain="categories">featured</category><category domain="categories">gis</category><category domain="categories">qfield</category><category domain="categories">qgis</category><category domain="tags">qgis.org</category></item><item><title>A star is born, QGIS mobile is now QField</title><link>https://qfield.org/blog/2015/01/28/a-star-is-born-qgis-mobile-is-now-qfield/</link><pubDate>Wed, 28 Jan 2015 08:02:57 +0000</pubDate><guid>https://qfield.org/blog/2015/01/28/a-star-is-born-qgis-mobile-is-now-qfield/</guid><description>&lt;div class="gallery-wrapper"
-data-gallery-id="gallery-1797476538-161317247"
+data-gallery-id="gallery-1797519520-840992473"
 data-autoplay="false"
 data-interval="5000"
 data-controls="true"
 data-indicators="true"&gt;
 &lt;/div&gt;
 &lt;style&gt;
-#gallery-1797476538-161317247 .carousel-item .gallery-img {
+#gallery-1797519520-840992473 .carousel-item .gallery-img {
 height: 400px !important;
 width: 100% !important;
 object-fit: cover !important;
 object-position: center center !important;
 display: block !important;
 }
-#gallery-1797476538-161317247 .carousel-item {
+#gallery-1797519520-840992473 .carousel-item {
 height: auto;
 }
-#gallery-1797476538-161317247 .carousel-item .figure {
+#gallery-1797519520-840992473 .carousel-item .figure {
 margin: 0;
 width: 100%;
 display: flex;
@@ -4203,10 +4246,10 @@ justify-content: center;
 position: relative;
 text-align: center;
 }
-#gallery-1797476538-161317247 .carousel-item .figure .gallery-img {
+#gallery-1797519520-840992473 .carousel-item .figure .gallery-img {
 width: 100% !important;
 }
-#gallery-1797476538-161317247 .carousel-item .figure .figure-caption {
+#gallery-1797519520-840992473 .carousel-item .figure .figure-caption {
 position: absolute;
 bottom: 1rem;
 left: 50%;
@@ -4214,12 +4257,12 @@ transform: translateX(-50%);
 margin: 0;
 }
 @media (max-width: 768px) {
-#gallery-1797476538-161317247 .carousel-item .gallery-img {
+#gallery-1797519520-840992473 .carousel-item .gallery-img {
 height: 300px !important;
 }
 }
 @media (max-width: 576px) {
-#gallery-1797476538-161317247 .carousel-item .gallery-img {
+#gallery-1797519520-840992473 .carousel-item .gallery-img {
 height: 250px !important;
 }
 }
@@ -4231,7 +4274,7 @@ height: 250px !important;
 
 
 <div class="gallery-wrapper" 
-     data-gallery-id="gallery-1797476538-161317247"
+     data-gallery-id="gallery-1797519520-840992473"
      data-autoplay="false"
      data-interval="5000"
      data-controls="true"
@@ -4241,7 +4284,7 @@ height: 250px !important;
 
 <style>
  
-#gallery-1797476538-161317247 .carousel-item .gallery-img {
+#gallery-1797519520-840992473 .carousel-item .gallery-img {
   height: 400px !important;
   width: 100% !important;
   object-fit: cover !important;
@@ -4249,11 +4292,11 @@ height: 250px !important;
   display: block !important;
 }
 
-#gallery-1797476538-161317247 .carousel-item {
+#gallery-1797519520-840992473 .carousel-item {
   height: auto;
 }
 
-#gallery-1797476538-161317247 .carousel-item .figure {
+#gallery-1797519520-840992473 .carousel-item .figure {
   margin: 0;
   width: 100%;
   display: flex;
@@ -4262,11 +4305,11 @@ height: 250px !important;
   text-align: center;
 }
 
-#gallery-1797476538-161317247 .carousel-item .figure .gallery-img {
+#gallery-1797519520-840992473 .carousel-item .figure .gallery-img {
   width: 100% !important;
 }
 
-#gallery-1797476538-161317247 .carousel-item .figure .figure-caption {
+#gallery-1797519520-840992473 .carousel-item .figure .figure-caption {
   position: absolute;
   bottom: 1rem;
   left: 50%;
@@ -4275,13 +4318,13 @@ height: 250px !important;
 }
 
 @media (max-width: 768px) {
-  #gallery-1797476538-161317247 .carousel-item .gallery-img {
+  #gallery-1797519520-840992473 .carousel-item .gallery-img {
     height: 300px !important;
   }
 }
 
 @media (max-width: 576px) {
-  #gallery-1797476538-161317247 .carousel-item .gallery-img {
+  #gallery-1797519520-840992473 .carousel-item .gallery-img {
     height: 250px !important;
   }
 }
