@@ -63,7 +63,9 @@
 <p>As always, make sure you <a href="https://github.com/opengisch/QField/releases/tag/v4.4.0" target="_blank" rel="noopener">read the full changelog</a>
  to keep on top of everything else we’ve not covered here.</p>
 <h2 id="euphrates-release-name">“Euphrates” release name</h2>
-<p>XXX</p>
+<p>The Euphrates is the longest river in Western Asia, running some 2,800 km from the Turkish highlands through Syria and Iraq to the sea. Dams and irrigation schemes along its course have changed it in ways that are still being measured: reservoirs lose water to evaporation, salinity has risen in Iraq, and the Mesopotamian Marshes and species like the endangered Euphrates softshell turtle are under pressure. Climate change adds to it, and in 2021 Iraq&rsquo;s Ministry of Water Resources warned that the river could dry out by 2040. The rising reservoirs have also flooded archaeological sites from Zeugma to Jerf el Ahmar, many of them documented in international salvage campaigns just before they went under water.</p>
+<p>At OPENGIS.ch, we see the Euphrates as a reminder that understanding a river shared by multiple countries, and everything it holds, starts with careful documentation on the ground, often in places that are remote or sensitive. That is what QField is built for.</p>
+<p>Happy field mapping!</p>
 ]]></content:encoded>
       <category domain="categories">releases</category>
       <category domain="categories">highlights</category>
@@ -503,7 +505,7 @@
 </p>
 
 <hr>
-<h3 id="from-hahahugoshortcode12s2hbhb-to-the-world">From <span class="text-qfield">Switzerland</span>
+<h3 id="from-hahahugoshortcode13s2hbhb-to-the-world">From <span class="text-qfield">Switzerland</span>
  to the world!🇨🇭</h3>
 <p>Born in the Swiss Alps, raised by open-source, and now <strong>roaming the globe</strong>, QField has gone international! What started in Switzerland is now in the hands of field mappers, researchers, and GIS pros on six continents. Thank you for taking QField <strong>worldwide</strong>! 🌍</p>
 <figure class="figure text-center mb-4"><img src="/pr-preview/pr-113/blog/2025/05/29/1-million-downloads-qfields-big-milestone/qf-switzerland-5_hu_128a0da4020cfbc6.png" srcset="/pr-preview/pr-113/blog/2025/05/29/1-million-downloads-qfields-big-milestone/qf-switzerland-5_hu_128a0da4020cfbc6.png 1x, /pr-preview/pr-113/blog/2025/05/29/1-million-downloads-qfields-big-milestone/qf-switzerland-5_hu_d945cb3b966e37d4.png 2x"
@@ -511,7 +513,7 @@
          class="figure-img img-fluid gallery-img" width="1200" height="675"
          loading="lazy"></figure>
 
-<h4 id="mapping-the-hahahugoshortcode12s4hbhb-one-field-at-a-time"><strong>Mapping the <span class="text-qfield">world</span>
+<h4 id="mapping-the-hahahugoshortcode13s4hbhb-one-field-at-a-time"><strong>Mapping the <span class="text-qfield">world</span>
  one field at a time.</strong></h4>
 <hr>
 <h3 id="the-numbers-tell-a-story-">The numbers tell a <em>story</em> 📖</h3>
@@ -1311,7 +1313,7 @@ Want to know more about the idea of community-driven open-source projects and th
 
 
 <div class="gallery-wrapper" 
-     data-gallery-id="gallery-1797416490-186520091"
+     data-gallery-id="gallery-1797518203-642641512"
      data-autoplay="false"
      data-interval="5000"
      data-controls="true"
@@ -1357,7 +1359,7 @@ Want to know more about the idea of community-driven open-source projects and th
 
 <style>
  
-#gallery-1797416490-186520091 .carousel-item .gallery-img {
+#gallery-1797518203-642641512 .carousel-item .gallery-img {
   height: 400px !important;
   width: 100% !important;
   object-fit: cover !important;
@@ -1365,11 +1367,11 @@ Want to know more about the idea of community-driven open-source projects and th
   display: block !important;
 }
 
-#gallery-1797416490-186520091 .carousel-item {
+#gallery-1797518203-642641512 .carousel-item {
   height: auto;
 }
 
-#gallery-1797416490-186520091 .carousel-item .figure {
+#gallery-1797518203-642641512 .carousel-item .figure {
   margin: 0;
   width: 100%;
   display: flex;
@@ -1378,11 +1380,11 @@ Want to know more about the idea of community-driven open-source projects and th
   text-align: center;
 }
 
-#gallery-1797416490-186520091 .carousel-item .figure .gallery-img {
+#gallery-1797518203-642641512 .carousel-item .figure .gallery-img {
   width: 100% !important;
 }
 
-#gallery-1797416490-186520091 .carousel-item .figure .figure-caption {
+#gallery-1797518203-642641512 .carousel-item .figure .figure-caption {
   position: absolute;
   bottom: 1rem;
   left: 50%;
@@ -1391,13 +1393,13 @@ Want to know more about the idea of community-driven open-source projects and th
 }
 
 @media (max-width: 768px) {
-  #gallery-1797416490-186520091 .carousel-item .gallery-img {
+  #gallery-1797518203-642641512 .carousel-item .gallery-img {
     height: 300px !important;
   }
 }
 
 @media (max-width: 576px) {
-  #gallery-1797416490-186520091 .carousel-item .gallery-img {
+  #gallery-1797518203-642641512 .carousel-item .gallery-img {
     height: 250px !important;
   }
 }
@@ -1677,7 +1679,7 @@ Cheers</p>
 
 
 <div class="gallery-wrapper" 
-     data-gallery-id="gallery-1797416473-129009639"
+     data-gallery-id="gallery-1797518191-319699507"
      data-autoplay="false"
      data-interval="5000"
      data-controls="true"
@@ -1706,7 +1708,7 @@ Cheers</p>
 
 <style>
  
-#gallery-1797416473-129009639 .carousel-item .gallery-img {
+#gallery-1797518191-319699507 .carousel-item .gallery-img {
   height: 400px !important;
   width: 100% !important;
   object-fit: cover !important;
@@ -1714,11 +1716,11 @@ Cheers</p>
   display: block !important;
 }
 
-#gallery-1797416473-129009639 .carousel-item {
+#gallery-1797518191-319699507 .carousel-item {
   height: auto;
 }
 
-#gallery-1797416473-129009639 .carousel-item .figure {
+#gallery-1797518191-319699507 .carousel-item .figure {
   margin: 0;
   width: 100%;
   display: flex;
@@ -1727,11 +1729,11 @@ Cheers</p>
   text-align: center;
 }
 
-#gallery-1797416473-129009639 .carousel-item .figure .gallery-img {
+#gallery-1797518191-319699507 .carousel-item .figure .gallery-img {
   width: 100% !important;
 }
 
-#gallery-1797416473-129009639 .carousel-item .figure .figure-caption {
+#gallery-1797518191-319699507 .carousel-item .figure .figure-caption {
   position: absolute;
   bottom: 1rem;
   left: 50%;
@@ -1740,13 +1742,13 @@ Cheers</p>
 }
 
 @media (max-width: 768px) {
-  #gallery-1797416473-129009639 .carousel-item .gallery-img {
+  #gallery-1797518191-319699507 .carousel-item .gallery-img {
     height: 300px !important;
   }
 }
 
 @media (max-width: 576px) {
-  #gallery-1797416473-129009639 .carousel-item .gallery-img {
+  #gallery-1797518191-319699507 .carousel-item .gallery-img {
     height: 250px !important;
   }
 }
@@ -1812,7 +1814,7 @@ cheers</p>
 
 
 <div class="gallery-wrapper" 
-     data-gallery-id="gallery-1797416477-204381354"
+     data-gallery-id="gallery-1797518193-684632868"
      data-autoplay="false"
      data-interval="5000"
      data-controls="true"
@@ -1847,7 +1849,7 @@ cheers</p>
 
 <style>
  
-#gallery-1797416477-204381354 .carousel-item .gallery-img {
+#gallery-1797518193-684632868 .carousel-item .gallery-img {
   height: 400px !important;
   width: 100% !important;
   object-fit: cover !important;
@@ -1855,11 +1857,11 @@ cheers</p>
   display: block !important;
 }
 
-#gallery-1797416477-204381354 .carousel-item {
+#gallery-1797518193-684632868 .carousel-item {
   height: auto;
 }
 
-#gallery-1797416477-204381354 .carousel-item .figure {
+#gallery-1797518193-684632868 .carousel-item .figure {
   margin: 0;
   width: 100%;
   display: flex;
@@ -1868,11 +1870,11 @@ cheers</p>
   text-align: center;
 }
 
-#gallery-1797416477-204381354 .carousel-item .figure .gallery-img {
+#gallery-1797518193-684632868 .carousel-item .figure .gallery-img {
   width: 100% !important;
 }
 
-#gallery-1797416477-204381354 .carousel-item .figure .figure-caption {
+#gallery-1797518193-684632868 .carousel-item .figure .figure-caption {
   position: absolute;
   bottom: 1rem;
   left: 50%;
@@ -1881,13 +1883,13 @@ cheers</p>
 }
 
 @media (max-width: 768px) {
-  #gallery-1797416477-204381354 .carousel-item .gallery-img {
+  #gallery-1797518193-684632868 .carousel-item .gallery-img {
     height: 300px !important;
   }
 }
 
 @media (max-width: 576px) {
-  #gallery-1797416477-204381354 .carousel-item .gallery-img {
+  #gallery-1797518193-684632868 .carousel-item .gallery-img {
     height: 250px !important;
   }
 }
@@ -1908,7 +1910,7 @@ cheers</p>
 
 
 <div class="gallery-wrapper" 
-     data-gallery-id="gallery-1797416480-609866684"
+     data-gallery-id="gallery-1797518196-90355880"
      data-autoplay="false"
      data-interval="5000"
      data-controls="true"
@@ -1946,7 +1948,7 @@ cheers</p>
 
 <style>
  
-#gallery-1797416480-609866684 .carousel-item .gallery-img {
+#gallery-1797518196-90355880 .carousel-item .gallery-img {
   height: 400px !important;
   width: 100% !important;
   object-fit: cover !important;
@@ -1954,11 +1956,11 @@ cheers</p>
   display: block !important;
 }
 
-#gallery-1797416480-609866684 .carousel-item {
+#gallery-1797518196-90355880 .carousel-item {
   height: auto;
 }
 
-#gallery-1797416480-609866684 .carousel-item .figure {
+#gallery-1797518196-90355880 .carousel-item .figure {
   margin: 0;
   width: 100%;
   display: flex;
@@ -1967,11 +1969,11 @@ cheers</p>
   text-align: center;
 }
 
-#gallery-1797416480-609866684 .carousel-item .figure .gallery-img {
+#gallery-1797518196-90355880 .carousel-item .figure .gallery-img {
   width: 100% !important;
 }
 
-#gallery-1797416480-609866684 .carousel-item .figure .figure-caption {
+#gallery-1797518196-90355880 .carousel-item .figure .figure-caption {
   position: absolute;
   bottom: 1rem;
   left: 50%;
@@ -1980,13 +1982,13 @@ cheers</p>
 }
 
 @media (max-width: 768px) {
-  #gallery-1797416480-609866684 .carousel-item .gallery-img {
+  #gallery-1797518196-90355880 .carousel-item .gallery-img {
     height: 300px !important;
   }
 }
 
 @media (max-width: 576px) {
-  #gallery-1797416480-609866684 .carousel-item .gallery-img {
+  #gallery-1797518196-90355880 .carousel-item .gallery-img {
     height: 250px !important;
   }
 }
@@ -2260,7 +2262,7 @@ Do you need help setting up complex forms? Don&rsquo;t hesitate to <a href="/pr-
 
 
 <div class="gallery-wrapper" 
-     data-gallery-id="gallery-1797416501-361354042"
+     data-gallery-id="gallery-1797518212-671016475"
      data-autoplay="false"
      data-interval="5000"
      data-controls="true"
@@ -2282,7 +2284,7 @@ Do you need help setting up complex forms? Don&rsquo;t hesitate to <a href="/pr-
 
 <style>
  
-#gallery-1797416501-361354042 .carousel-item .gallery-img {
+#gallery-1797518212-671016475 .carousel-item .gallery-img {
   height: 400px !important;
   width: 100% !important;
   object-fit: cover !important;
@@ -2290,11 +2292,11 @@ Do you need help setting up complex forms? Don&rsquo;t hesitate to <a href="/pr-
   display: block !important;
 }
 
-#gallery-1797416501-361354042 .carousel-item {
+#gallery-1797518212-671016475 .carousel-item {
   height: auto;
 }
 
-#gallery-1797416501-361354042 .carousel-item .figure {
+#gallery-1797518212-671016475 .carousel-item .figure {
   margin: 0;
   width: 100%;
   display: flex;
@@ -2303,11 +2305,11 @@ Do you need help setting up complex forms? Don&rsquo;t hesitate to <a href="/pr-
   text-align: center;
 }
 
-#gallery-1797416501-361354042 .carousel-item .figure .gallery-img {
+#gallery-1797518212-671016475 .carousel-item .figure .gallery-img {
   width: 100% !important;
 }
 
-#gallery-1797416501-361354042 .carousel-item .figure .figure-caption {
+#gallery-1797518212-671016475 .carousel-item .figure .figure-caption {
   position: absolute;
   bottom: 1rem;
   left: 50%;
@@ -2316,13 +2318,13 @@ Do you need help setting up complex forms? Don&rsquo;t hesitate to <a href="/pr-
 }
 
 @media (max-width: 768px) {
-  #gallery-1797416501-361354042 .carousel-item .gallery-img {
+  #gallery-1797518212-671016475 .carousel-item .gallery-img {
     height: 300px !important;
   }
 }
 
 @media (max-width: 576px) {
-  #gallery-1797416501-361354042 .carousel-item .gallery-img {
+  #gallery-1797518212-671016475 .carousel-item .gallery-img {
     height: 250px !important;
   }
 }
@@ -2463,7 +2465,7 @@ Do you need help setting up complex forms? Don&rsquo;t hesitate to <a href="/pr-
 
 
 <div class="gallery-wrapper" 
-     data-gallery-id="gallery-1797416496-229005961"
+     data-gallery-id="gallery-1797518209-8339024"
      data-autoplay="false"
      data-interval="5000"
      data-controls="true"
@@ -2492,7 +2494,7 @@ Do you need help setting up complex forms? Don&rsquo;t hesitate to <a href="/pr-
 
 <style>
  
-#gallery-1797416496-229005961 .carousel-item .gallery-img {
+#gallery-1797518209-8339024 .carousel-item .gallery-img {
   height: 400px !important;
   width: 100% !important;
   object-fit: cover !important;
@@ -2500,11 +2502,11 @@ Do you need help setting up complex forms? Don&rsquo;t hesitate to <a href="/pr-
   display: block !important;
 }
 
-#gallery-1797416496-229005961 .carousel-item {
+#gallery-1797518209-8339024 .carousel-item {
   height: auto;
 }
 
-#gallery-1797416496-229005961 .carousel-item .figure {
+#gallery-1797518209-8339024 .carousel-item .figure {
   margin: 0;
   width: 100%;
   display: flex;
@@ -2513,11 +2515,11 @@ Do you need help setting up complex forms? Don&rsquo;t hesitate to <a href="/pr-
   text-align: center;
 }
 
-#gallery-1797416496-229005961 .carousel-item .figure .gallery-img {
+#gallery-1797518209-8339024 .carousel-item .figure .gallery-img {
   width: 100% !important;
 }
 
-#gallery-1797416496-229005961 .carousel-item .figure .figure-caption {
+#gallery-1797518209-8339024 .carousel-item .figure .figure-caption {
   position: absolute;
   bottom: 1rem;
   left: 50%;
@@ -2526,13 +2528,13 @@ Do you need help setting up complex forms? Don&rsquo;t hesitate to <a href="/pr-
 }
 
 @media (max-width: 768px) {
-  #gallery-1797416496-229005961 .carousel-item .gallery-img {
+  #gallery-1797518209-8339024 .carousel-item .gallery-img {
     height: 300px !important;
   }
 }
 
 @media (max-width: 576px) {
-  #gallery-1797416496-229005961 .carousel-item .gallery-img {
+  #gallery-1797518209-8339024 .carousel-item .gallery-img {
     height: 250px !important;
   }
 }
