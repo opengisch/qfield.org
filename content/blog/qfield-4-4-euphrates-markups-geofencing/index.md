@@ -1,6 +1,6 @@
 ---
 title: 'QField 4.4 “Euphrates”: Mark this release, it’s a great one'
-date: '2026-12-15T00:07:00'
+date: '2026-12-17T00:07:00'
 author: 'Mathieu'
 description: "A new version of QField has made its way into app stores just in time for the holidays. This one is packed with new features, including some long requested improvements and functionality that open doors to fresh possibilities while in the field."
 categories:
