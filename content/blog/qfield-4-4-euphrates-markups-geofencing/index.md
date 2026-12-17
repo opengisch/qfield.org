@@ -75,4 +75,8 @@ As always, make sure you [read the full changelog](https://github.com/opengisch/
 
 ## “Euphrates” release name
 
-XXX
+The Euphrates is the longest river in Western Asia, running some 2,800 km from the Turkish highlands through Syria and Iraq to the sea. Dams and irrigation schemes along its course have changed it in ways that are still being measured: reservoirs lose water to evaporation, salinity has risen in Iraq, and the Mesopotamian Marshes and species like the endangered Euphrates softshell turtle are under pressure. Climate change adds to it, and in 2021 Iraq's Ministry of Water Resources warned that the river could dry out by 2040. The rising reservoirs have also flooded archaeological sites from Zeugma to Jerf el Ahmar, many of them documented in international salvage campaigns just before they went under water.
+
+At OPENGIS.ch, we see the Euphrates as a reminder that understanding a river shared by multiple countries, and everything it holds, starts with careful documentation on the ground, often in places that are remote or sensitive. That is what QField is built for.
+
+Happy field mapping!
