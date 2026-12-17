@@ -12,20 +12,20 @@
     
     
     
-    <lastBuildDate>Tue, 15 Dec 2026 00:07:00 +0000</lastBuildDate><atom:link href="https://qfield.org/pr-preview/pr-113/categories/releases/feed.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Thu, 17 Dec 2026 00:07:00 +0000</lastBuildDate><atom:link href="https://qfield.org/pr-preview/pr-113/categories/releases/feed.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>QField 4.4 “Euphrates”: Mark this release, it’s a great one</title>
-      <link>https://qfield.org/pr-preview/pr-113/blog/2026/12/15/qfield-4.4-euphrates-mark-this-release-its-a-great-one/</link>
-      <pubDate>Tue, 15 Dec 2026 00:07:00 +0000</pubDate>
+      <link>https://qfield.org/pr-preview/pr-113/blog/2026/12/17/qfield-4.4-euphrates-mark-this-release-its-a-great-one/</link>
+      <pubDate>Thu, 17 Dec 2026 00:07:00 +0000</pubDate>
       
-      <guid>https://qfield.org/pr-preview/pr-113/blog/2026/12/15/qfield-4.4-euphrates-mark-this-release-its-a-great-one/</guid>
+      <guid>https://qfield.org/pr-preview/pr-113/blog/2026/12/17/qfield-4.4-euphrates-mark-this-release-its-a-great-one/</guid>
       
       
-      <media:content url="https://qfield.org/pr-preview/pr-113/blog/2026/12/15/qfield-4.4-euphrates-mark-this-release-its-a-great-one/qfield-44-splash.webp" medium="image" />
+      <media:content url="https://qfield.org/pr-preview/pr-113/blog/2026/12/17/qfield-4.4-euphrates-mark-this-release-its-a-great-one/qfield-44-splash.webp" medium="image" />
       <description>A new version of QField has made its way into app stores just in time for the holidays. This one is packed with new features, including some long requested improvements and functionality that open doors to fresh possibilities while in the field.</description>
       <content:encoded><![CDATA[<p>A new version of QField has made its way into app stores just in time for the holidays. This one is packed with new features, including some long requested improvements and functionality that open doors to fresh possibilities while in the field.</p>
 <h2 id="main-highlights">Main highlights</h2>
-<p><img src="/pr-preview/pr-113/blog/2026/12/15/qfield-4.4-euphrates-mark-this-release-its-a-great-one/qfield-44-splash.webp" alt=""></p>
+<p><img src="/pr-preview/pr-113/blog/2026/12/17/qfield-4.4-euphrates-mark-this-release-its-a-great-one/qfield-44-splash.webp" alt=""></p>
 <h3 id="markups">Markups</h3>
 <p>The star of this release is a new <strong>new markup framework allowing users to doodle lines, polygons, and points on top of the map</strong> canvas. These project-bound sketches – called markups in QField – are georeferenced, come with an editable description field, and are always available including on read-only projects and standalone datasets.</p>
 <p>Individual markups are regrouped within collections managed in the side dashboard right above the layers tree. They can be toggled on and off and exported to GeoJSON. To know more about this functionality, head over to <a href="https://docs.qfield.org/fieldwork/data-collection/markups/" target="_blank" rel="noopener">the relevant documentation page</a>
@@ -33,18 +33,18 @@
 <h3 id="boosted-geofencing">Boosted geofencing</h3>
 <p>Next up in our queue are two improvements to the preexisting geofencing feature.</p>
 <p>On top of the haptic feedback <strong>when trespassing into a prohibited area, audio alerts are now available in the form of a simple alarm sound or an informative speech-driven narrative</strong> relying on the prohibited area’s display name. Both auditory and haptic feedback can be toggled when users and/or administrators are preparing projects in QGIS through the QFieldSync plugin.</p>
-<p><img src="/pr-preview/pr-113/blog/2026/12/15/qfield-4.4-euphrates-mark-this-release-its-a-great-one/qfield-geofencing-settings.webp" alt=""></p>
+<p><img src="/pr-preview/pr-113/blog/2026/12/17/qfield-4.4-euphrates-mark-this-release-its-a-great-one/qfield-geofencing-settings.webp" alt=""></p>
 <p>In addition, users are now able to <strong>filter the geofencing areas layer allowing for context-driven prohibitions</strong>. This feature comes in super handy when using QField app-wide configurable variables or QFieldCloud details such as @cloud_username and [the brand new] @cloud_teams variables.</p>
 <h3 id="qfieldcloud-enhancements">QFieldCloud enhancements</h3>
 <p>As part of this new version, a ton of energy was poured into improving QFieldCloud attachments upload experience. On top of a number of stability and reliability improvements committed, <strong>users are now able to stay on top of their uploads through a brand new attachments history popup</strong> within the cloud project panel. The popup provides crucial logs of pending and processed uploads with success indicators.</p>
 <p>Furthermore, the <strong>project folder view now attaches badges to items reflecting the synchronization status</strong> of project images, generated layout PDFs, markup collections, and more. It’s never been easier to spot content that has yet to be uploaded to QFieldCloud.</p>
-<p><img src="/pr-preview/pr-113/blog/2026/12/15/qfield-4.4-euphrates-mark-this-release-its-a-great-one/qfieldcloud-attachments-upload-improvements.webp" alt=""></p>
+<p><img src="/pr-preview/pr-113/blog/2026/12/17/qfield-4.4-euphrates-mark-this-release-its-a-great-one/qfieldcloud-attachments-upload-improvements.webp" alt=""></p>
 <p>Ever made a feature edit you immediately regretted? We’ve got you covered with this new version. You can now <strong>revert individual local changes made to a cloud project before uploading</strong> your work back to QFieldCloud.</p>
 <p>Lastly, a new in-app sign up experience has simplified the registration process. If you have not yet tried QFieldCloud, it’s never been easier to <a href="https://app.qfield.cloud/" target="_blank" rel="noopener">get your free community account</a>
 !</p>
 <h3 id="digitizing-panel-and-feature-form-improvements">Digitizing panel and feature form improvements</h3>
 <p>Many users have asked for this one: <strong>when starting digitizing, a new panel now shows the name and geometry type of the layer</strong> (or markup collection!) being worked on. Users can easily switch to another layer via its drop-down combo box. Newcomers and longtime users will both find it easier to use.</p>
-<p><img src="/pr-preview/pr-113/blog/2026/12/15/qfield-4.4-euphrates-mark-this-release-its-a-great-one/qfield-digitizing-layer-panel.webp" alt=""></p>
+<p><img src="/pr-preview/pr-113/blog/2026/12/17/qfield-4.4-euphrates-mark-this-release-its-a-great-one/qfield-digitizing-layer-panel.webp" alt=""></p>
 <p>Onto the feature form, this version offers an array of improvements and interoperability with QGIS including:</p>
 <ul>
 <li>Support for the <strong>unique value editor widget</strong> and the <strong>range editor widget’s dial mode</strong> as well as <strong>user-configurable color editor widget</strong> via the project colors presets;</li>
