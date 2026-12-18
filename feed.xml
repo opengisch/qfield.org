@@ -823,7 +823,7 @@ At first, the idea might sound like giving people a basemap. But it was more tha
 
 
 <div class="gallery-wrapper" 
-     data-gallery-id="gallery-1797519532-613433886"
+     data-gallery-id="gallery-1797562949-383866689"
      data-autoplay="false"
      data-interval="5000"
      data-controls="true"
@@ -851,7 +851,7 @@ At first, the idea might sound like giving people a basemap. But it was more tha
 
 <style>
  
-#gallery-1797519532-613433886 .carousel-item .gallery-img {
+#gallery-1797562949-383866689 .carousel-item .gallery-img {
   height: 400px !important;
   width: 100% !important;
   object-fit: cover !important;
@@ -859,11 +859,11 @@ At first, the idea might sound like giving people a basemap. But it was more tha
   display: block !important;
 }
 
-#gallery-1797519532-613433886 .carousel-item {
+#gallery-1797562949-383866689 .carousel-item {
   height: auto;
 }
 
-#gallery-1797519532-613433886 .carousel-item .figure {
+#gallery-1797562949-383866689 .carousel-item .figure {
   margin: 0;
   width: 100%;
   display: flex;
@@ -872,11 +872,11 @@ At first, the idea might sound like giving people a basemap. But it was more tha
   text-align: center;
 }
 
-#gallery-1797519532-613433886 .carousel-item .figure .gallery-img {
+#gallery-1797562949-383866689 .carousel-item .figure .gallery-img {
   width: 100% !important;
 }
 
-#gallery-1797519532-613433886 .carousel-item .figure .figure-caption {
+#gallery-1797562949-383866689 .carousel-item .figure .figure-caption {
   position: absolute;
   bottom: 1rem;
   left: 50%;
@@ -885,13 +885,13 @@ At first, the idea might sound like giving people a basemap. But it was more tha
 }
 
 @media (max-width: 768px) {
-  #gallery-1797519532-613433886 .carousel-item .gallery-img {
+  #gallery-1797562949-383866689 .carousel-item .gallery-img {
     height: 300px !important;
   }
 }
 
 @media (max-width: 576px) {
-  #gallery-1797519532-613433886 .carousel-item .gallery-img {
+  #gallery-1797562949-383866689 .carousel-item .gallery-img {
     height: 250px !important;
   }
 }
@@ -2084,7 +2084,7 @@ User Conference 2025 in Norrköping! The event was extremely well organised — 
 
 
 <div class="gallery-wrapper" 
-     data-gallery-id="gallery-1797519506-294100216"
+     data-gallery-id="gallery-1797562920-137691361"
      data-autoplay="false"
      data-interval="5000"
      data-controls="true"
@@ -2112,7 +2112,7 @@ User Conference 2025 in Norrköping! The event was extremely well organised — 
 
 <style>
  
-#gallery-1797519506-294100216 .carousel-item .gallery-img {
+#gallery-1797562920-137691361 .carousel-item .gallery-img {
   height: 400px !important;
   width: 100% !important;
   object-fit: cover !important;
@@ -2120,11 +2120,11 @@ User Conference 2025 in Norrköping! The event was extremely well organised — 
   display: block !important;
 }
 
-#gallery-1797519506-294100216 .carousel-item {
+#gallery-1797562920-137691361 .carousel-item {
   height: auto;
 }
 
-#gallery-1797519506-294100216 .carousel-item .figure {
+#gallery-1797562920-137691361 .carousel-item .figure {
   margin: 0;
   width: 100%;
   display: flex;
@@ -2133,11 +2133,11 @@ User Conference 2025 in Norrköping! The event was extremely well organised — 
   text-align: center;
 }
 
-#gallery-1797519506-294100216 .carousel-item .figure .gallery-img {
+#gallery-1797562920-137691361 .carousel-item .figure .gallery-img {
   width: 100% !important;
 }
 
-#gallery-1797519506-294100216 .carousel-item .figure .figure-caption {
+#gallery-1797562920-137691361 .carousel-item .figure .figure-caption {
   position: absolute;
   bottom: 1rem;
   left: 50%;
@@ -2146,13 +2146,13 @@ User Conference 2025 in Norrköping! The event was extremely well organised — 
 }
 
 @media (max-width: 768px) {
-  #gallery-1797519506-294100216 .carousel-item .gallery-img {
+  #gallery-1797562920-137691361 .carousel-item .gallery-img {
     height: 300px !important;
   }
 }
 
 @media (max-width: 576px) {
-  #gallery-1797519506-294100216 .carousel-item .gallery-img {
+  #gallery-1797562920-137691361 .carousel-item .gallery-img {
     height: 250px !important;
   }
 }
@@ -2203,7 +2203,7 @@ I spoke about where we’re headed next, what new features are coming, and how w
 
 
 <div class="gallery-wrapper" 
-     data-gallery-id="gallery-1797519508-314723599"
+     data-gallery-id="gallery-1797562921-725184359"
      data-autoplay="false"
      data-interval="5000"
      data-controls="true"
@@ -2231,7 +2231,7 @@ I spoke about where we’re headed next, what new features are coming, and how w
 
 <style>
  
-#gallery-1797519508-314723599 .carousel-item .gallery-img {
+#gallery-1797562921-725184359 .carousel-item .gallery-img {
   height: 400px !important;
   width: 100% !important;
   object-fit: cover !important;
@@ -2239,11 +2239,11 @@ I spoke about where we’re headed next, what new features are coming, and how w
   display: block !important;
 }
 
-#gallery-1797519508-314723599 .carousel-item {
+#gallery-1797562921-725184359 .carousel-item {
   height: auto;
 }
 
-#gallery-1797519508-314723599 .carousel-item .figure {
+#gallery-1797562921-725184359 .carousel-item .figure {
   margin: 0;
   width: 100%;
   display: flex;
@@ -2252,11 +2252,11 @@ I spoke about where we’re headed next, what new features are coming, and how w
   text-align: center;
 }
 
-#gallery-1797519508-314723599 .carousel-item .figure .gallery-img {
+#gallery-1797562921-725184359 .carousel-item .figure .gallery-img {
   width: 100% !important;
 }
 
-#gallery-1797519508-314723599 .carousel-item .figure .figure-caption {
+#gallery-1797562921-725184359 .carousel-item .figure .figure-caption {
   position: absolute;
   bottom: 1rem;
   left: 50%;
@@ -2265,13 +2265,13 @@ I spoke about where we’re headed next, what new features are coming, and how w
 }
 
 @media (max-width: 768px) {
-  #gallery-1797519508-314723599 .carousel-item .gallery-img {
+  #gallery-1797562921-725184359 .carousel-item .gallery-img {
     height: 300px !important;
   }
 }
 
 @media (max-width: 576px) {
-  #gallery-1797519508-314723599 .carousel-item .gallery-img {
+  #gallery-1797562921-725184359 .carousel-item .gallery-img {
     height: 250px !important;
   }
 }
@@ -2290,7 +2290,7 @@ Definitely not our last one. 💚</p>
 
 
 <div class="gallery-wrapper" 
-     data-gallery-id="gallery-1797519510-126795413"
+     data-gallery-id="gallery-1797562924-2647565"
      data-autoplay="false"
      data-interval="5000"
      data-controls="true"
@@ -2318,7 +2318,7 @@ Definitely not our last one. 💚</p>
 
 <style>
  
-#gallery-1797519510-126795413 .carousel-item .gallery-img {
+#gallery-1797562924-2647565 .carousel-item .gallery-img {
   height: 400px !important;
   width: 100% !important;
   object-fit: cover !important;
@@ -2326,11 +2326,11 @@ Definitely not our last one. 💚</p>
   display: block !important;
 }
 
-#gallery-1797519510-126795413 .carousel-item {
+#gallery-1797562924-2647565 .carousel-item {
   height: auto;
 }
 
-#gallery-1797519510-126795413 .carousel-item .figure {
+#gallery-1797562924-2647565 .carousel-item .figure {
   margin: 0;
   width: 100%;
   display: flex;
@@ -2339,11 +2339,11 @@ Definitely not our last one. 💚</p>
   text-align: center;
 }
 
-#gallery-1797519510-126795413 .carousel-item .figure .gallery-img {
+#gallery-1797562924-2647565 .carousel-item .figure .gallery-img {
   width: 100% !important;
 }
 
-#gallery-1797519510-126795413 .carousel-item .figure .figure-caption {
+#gallery-1797562924-2647565 .carousel-item .figure .figure-caption {
   position: absolute;
   bottom: 1rem;
   left: 50%;
@@ -2352,13 +2352,13 @@ Definitely not our last one. 💚</p>
 }
 
 @media (max-width: 768px) {
-  #gallery-1797519510-126795413 .carousel-item .gallery-img {
+  #gallery-1797562924-2647565 .carousel-item .gallery-img {
     height: 300px !important;
   }
 }
 
 @media (max-width: 576px) {
-  #gallery-1797519510-126795413 .carousel-item .gallery-img {
+  #gallery-1797562924-2647565 .carousel-item .gallery-img {
     height: 250px !important;
   }
 }
@@ -2379,7 +2379,7 @@ Definitely not our last one. 💚</p>
 
 
 <div class="gallery-wrapper" 
-     data-gallery-id="gallery-1797519513-487005425"
+     data-gallery-id="gallery-1797562927-105177285"
      data-autoplay="false"
      data-interval="5000"
      data-controls="true"
@@ -2407,7 +2407,7 @@ Definitely not our last one. 💚</p>
 
 <style>
  
-#gallery-1797519513-487005425 .carousel-item .gallery-img {
+#gallery-1797562927-105177285 .carousel-item .gallery-img {
   height: 400px !important;
   width: 100% !important;
   object-fit: cover !important;
@@ -2415,11 +2415,11 @@ Definitely not our last one. 💚</p>
   display: block !important;
 }
 
-#gallery-1797519513-487005425 .carousel-item {
+#gallery-1797562927-105177285 .carousel-item {
   height: auto;
 }
 
-#gallery-1797519513-487005425 .carousel-item .figure {
+#gallery-1797562927-105177285 .carousel-item .figure {
   margin: 0;
   width: 100%;
   display: flex;
@@ -2428,11 +2428,11 @@ Definitely not our last one. 💚</p>
   text-align: center;
 }
 
-#gallery-1797519513-487005425 .carousel-item .figure .gallery-img {
+#gallery-1797562927-105177285 .carousel-item .figure .gallery-img {
   width: 100% !important;
 }
 
-#gallery-1797519513-487005425 .carousel-item .figure .figure-caption {
+#gallery-1797562927-105177285 .carousel-item .figure .figure-caption {
   position: absolute;
   bottom: 1rem;
   left: 50%;
@@ -2441,13 +2441,13 @@ Definitely not our last one. 💚</p>
 }
 
 @media (max-width: 768px) {
-  #gallery-1797519513-487005425 .carousel-item .gallery-img {
+  #gallery-1797562927-105177285 .carousel-item .gallery-img {
     height: 300px !important;
   }
 }
 
 @media (max-width: 576px) {
-  #gallery-1797519513-487005425 .carousel-item .gallery-img {
+  #gallery-1797562927-105177285 .carousel-item .gallery-img {
     height: 250px !important;
   }
 }
@@ -3445,7 +3445,7 @@ loading="lazy"&gt;&lt;/figure&gt;
 
 
 <div class="gallery-wrapper" 
-     data-gallery-id="gallery-1797519516-900917969"
+     data-gallery-id="gallery-1797562930-755581138"
      data-autoplay="false"
      data-interval="5000"
      data-controls="true"
@@ -3491,7 +3491,7 @@ loading="lazy"&gt;&lt;/figure&gt;
 
 <style>
  
-#gallery-1797519516-900917969 .carousel-item .gallery-img {
+#gallery-1797562930-755581138 .carousel-item .gallery-img {
   height: 400px !important;
   width: 100% !important;
   object-fit: cover !important;
@@ -3499,11 +3499,11 @@ loading="lazy"&gt;&lt;/figure&gt;
   display: block !important;
 }
 
-#gallery-1797519516-900917969 .carousel-item {
+#gallery-1797562930-755581138 .carousel-item {
   height: auto;
 }
 
-#gallery-1797519516-900917969 .carousel-item .figure {
+#gallery-1797562930-755581138 .carousel-item .figure {
   margin: 0;
   width: 100%;
   display: flex;
@@ -3512,11 +3512,11 @@ loading="lazy"&gt;&lt;/figure&gt;
   text-align: center;
 }
 
-#gallery-1797519516-900917969 .carousel-item .figure .gallery-img {
+#gallery-1797562930-755581138 .carousel-item .figure .gallery-img {
   width: 100% !important;
 }
 
-#gallery-1797519516-900917969 .carousel-item .figure .figure-caption {
+#gallery-1797562930-755581138 .carousel-item .figure .figure-caption {
   position: absolute;
   bottom: 1rem;
   left: 50%;
@@ -3525,13 +3525,13 @@ loading="lazy"&gt;&lt;/figure&gt;
 }
 
 @media (max-width: 768px) {
-  #gallery-1797519516-900917969 .carousel-item .gallery-img {
+  #gallery-1797562930-755581138 .carousel-item .gallery-img {
     height: 300px !important;
   }
 }
 
 @media (max-width: 576px) {
-  #gallery-1797519516-900917969 .carousel-item .gallery-img {
+  #gallery-1797562930-755581138 .carousel-item .gallery-img {
     height: 250px !important;
   }
 }
@@ -3870,7 +3870,7 @@ Cheers</p>
 
 
 <div class="gallery-wrapper" 
-     data-gallery-id="gallery-1797519502-462256711"
+     data-gallery-id="gallery-1797562914-266686011"
      data-autoplay="false"
      data-interval="5000"
      data-controls="true"
@@ -3899,7 +3899,7 @@ Cheers</p>
 
 <style>
  
-#gallery-1797519502-462256711 .carousel-item .gallery-img {
+#gallery-1797562914-266686011 .carousel-item .gallery-img {
   height: 400px !important;
   width: 100% !important;
   object-fit: cover !important;
@@ -3907,11 +3907,11 @@ Cheers</p>
   display: block !important;
 }
 
-#gallery-1797519502-462256711 .carousel-item {
+#gallery-1797562914-266686011 .carousel-item {
   height: auto;
 }
 
-#gallery-1797519502-462256711 .carousel-item .figure {
+#gallery-1797562914-266686011 .carousel-item .figure {
   margin: 0;
   width: 100%;
   display: flex;
@@ -3920,11 +3920,11 @@ Cheers</p>
   text-align: center;
 }
 
-#gallery-1797519502-462256711 .carousel-item .figure .gallery-img {
+#gallery-1797562914-266686011 .carousel-item .figure .gallery-img {
   width: 100% !important;
 }
 
-#gallery-1797519502-462256711 .carousel-item .figure .figure-caption {
+#gallery-1797562914-266686011 .carousel-item .figure .figure-caption {
   position: absolute;
   bottom: 1rem;
   left: 50%;
@@ -3933,13 +3933,13 @@ Cheers</p>
 }
 
 @media (max-width: 768px) {
-  #gallery-1797519502-462256711 .carousel-item .gallery-img {
+  #gallery-1797562914-266686011 .carousel-item .gallery-img {
     height: 300px !important;
   }
 }
 
 @media (max-width: 576px) {
-  #gallery-1797519502-462256711 .carousel-item .gallery-img {
+  #gallery-1797562914-266686011 .carousel-item .gallery-img {
     height: 250px !important;
   }
 }
@@ -4005,7 +4005,7 @@ cheers</p>
 
 
 <div class="gallery-wrapper" 
-     data-gallery-id="gallery-1797519504-758954372"
+     data-gallery-id="gallery-1797562916-548124039"
      data-autoplay="false"
      data-interval="5000"
      data-controls="true"
@@ -4040,7 +4040,7 @@ cheers</p>
 
 <style>
  
-#gallery-1797519504-758954372 .carousel-item .gallery-img {
+#gallery-1797562916-548124039 .carousel-item .gallery-img {
   height: 400px !important;
   width: 100% !important;
   object-fit: cover !important;
@@ -4048,11 +4048,11 @@ cheers</p>
   display: block !important;
 }
 
-#gallery-1797519504-758954372 .carousel-item {
+#gallery-1797562916-548124039 .carousel-item {
   height: auto;
 }
 
-#gallery-1797519504-758954372 .carousel-item .figure {
+#gallery-1797562916-548124039 .carousel-item .figure {
   margin: 0;
   width: 100%;
   display: flex;
@@ -4061,11 +4061,11 @@ cheers</p>
   text-align: center;
 }
 
-#gallery-1797519504-758954372 .carousel-item .figure .gallery-img {
+#gallery-1797562916-548124039 .carousel-item .figure .gallery-img {
   width: 100% !important;
 }
 
-#gallery-1797519504-758954372 .carousel-item .figure .figure-caption {
+#gallery-1797562916-548124039 .carousel-item .figure .figure-caption {
   position: absolute;
   bottom: 1rem;
   left: 50%;
@@ -4074,13 +4074,13 @@ cheers</p>
 }
 
 @media (max-width: 768px) {
-  #gallery-1797519504-758954372 .carousel-item .gallery-img {
+  #gallery-1797562916-548124039 .carousel-item .gallery-img {
     height: 300px !important;
   }
 }
 
 @media (max-width: 576px) {
-  #gallery-1797519504-758954372 .carousel-item .gallery-img {
+  #gallery-1797562916-548124039 .carousel-item .gallery-img {
     height: 250px !important;
   }
 }
@@ -4101,7 +4101,7 @@ cheers</p>
 
 
 <div class="gallery-wrapper" 
-     data-gallery-id="gallery-1797519507-843579688"
+     data-gallery-id="gallery-1797562920-488093071"
      data-autoplay="false"
      data-interval="5000"
      data-controls="true"
@@ -4139,7 +4139,7 @@ cheers</p>
 
 <style>
  
-#gallery-1797519507-843579688 .carousel-item .gallery-img {
+#gallery-1797562920-488093071 .carousel-item .gallery-img {
   height: 400px !important;
   width: 100% !important;
   object-fit: cover !important;
@@ -4147,11 +4147,11 @@ cheers</p>
   display: block !important;
 }
 
-#gallery-1797519507-843579688 .carousel-item {
+#gallery-1797562920-488093071 .carousel-item {
   height: auto;
 }
 
-#gallery-1797519507-843579688 .carousel-item .figure {
+#gallery-1797562920-488093071 .carousel-item .figure {
   margin: 0;
   width: 100%;
   display: flex;
@@ -4160,11 +4160,11 @@ cheers</p>
   text-align: center;
 }
 
-#gallery-1797519507-843579688 .carousel-item .figure .gallery-img {
+#gallery-1797562920-488093071 .carousel-item .figure .gallery-img {
   width: 100% !important;
 }
 
-#gallery-1797519507-843579688 .carousel-item .figure .figure-caption {
+#gallery-1797562920-488093071 .carousel-item .figure .figure-caption {
   position: absolute;
   bottom: 1rem;
   left: 50%;
@@ -4173,13 +4173,13 @@ cheers</p>
 }
 
 @media (max-width: 768px) {
-  #gallery-1797519507-843579688 .carousel-item .gallery-img {
+  #gallery-1797562920-488093071 .carousel-item .gallery-img {
     height: 300px !important;
   }
 }
 
 @media (max-width: 576px) {
-  #gallery-1797519507-843579688 .carousel-item .gallery-img {
+  #gallery-1797562920-488093071 .carousel-item .gallery-img {
     height: 250px !important;
   }
 }
@@ -4421,7 +4421,7 @@ Do you need help setting up complex forms? Don&rsquo;t hesitate to <a href="/qgi
 
 
 <div class="gallery-wrapper" 
-     data-gallery-id="gallery-1797519528-15861317"
+     data-gallery-id="gallery-1797562944-494949372"
      data-autoplay="false"
      data-interval="5000"
      data-controls="true"
@@ -4443,7 +4443,7 @@ Do you need help setting up complex forms? Don&rsquo;t hesitate to <a href="/qgi
 
 <style>
  
-#gallery-1797519528-15861317 .carousel-item .gallery-img {
+#gallery-1797562944-494949372 .carousel-item .gallery-img {
   height: 400px !important;
   width: 100% !important;
   object-fit: cover !important;
@@ -4451,11 +4451,11 @@ Do you need help setting up complex forms? Don&rsquo;t hesitate to <a href="/qgi
   display: block !important;
 }
 
-#gallery-1797519528-15861317 .carousel-item {
+#gallery-1797562944-494949372 .carousel-item {
   height: auto;
 }
 
-#gallery-1797519528-15861317 .carousel-item .figure {
+#gallery-1797562944-494949372 .carousel-item .figure {
   margin: 0;
   width: 100%;
   display: flex;
@@ -4464,11 +4464,11 @@ Do you need help setting up complex forms? Don&rsquo;t hesitate to <a href="/qgi
   text-align: center;
 }
 
-#gallery-1797519528-15861317 .carousel-item .figure .gallery-img {
+#gallery-1797562944-494949372 .carousel-item .figure .gallery-img {
   width: 100% !important;
 }
 
-#gallery-1797519528-15861317 .carousel-item .figure .figure-caption {
+#gallery-1797562944-494949372 .carousel-item .figure .figure-caption {
   position: absolute;
   bottom: 1rem;
   left: 50%;
@@ -4477,13 +4477,13 @@ Do you need help setting up complex forms? Don&rsquo;t hesitate to <a href="/qgi
 }
 
 @media (max-width: 768px) {
-  #gallery-1797519528-15861317 .carousel-item .gallery-img {
+  #gallery-1797562944-494949372 .carousel-item .gallery-img {
     height: 300px !important;
   }
 }
 
 @media (max-width: 576px) {
-  #gallery-1797519528-15861317 .carousel-item .gallery-img {
+  #gallery-1797562944-494949372 .carousel-item .gallery-img {
     height: 250px !important;
   }
 }
@@ -4645,7 +4645,7 @@ and quietly releasing &lt;strong&gt;QField 1.3 - Ben Nevis&lt;/strong&gt; we cou
 
 
 <div class="gallery-wrapper" 
-     data-gallery-id="gallery-1797519521-260033416"
+     data-gallery-id="gallery-1797562936-575831792"
      data-autoplay="false"
      data-interval="5000"
      data-controls="true"
@@ -4674,7 +4674,7 @@ and quietly releasing &lt;strong&gt;QField 1.3 - Ben Nevis&lt;/strong&gt; we cou
 
 <style>
  
-#gallery-1797519521-260033416 .carousel-item .gallery-img {
+#gallery-1797562936-575831792 .carousel-item .gallery-img {
   height: 400px !important;
   width: 100% !important;
   object-fit: cover !important;
@@ -4682,11 +4682,11 @@ and quietly releasing &lt;strong&gt;QField 1.3 - Ben Nevis&lt;/strong&gt; we cou
   display: block !important;
 }
 
-#gallery-1797519521-260033416 .carousel-item {
+#gallery-1797562936-575831792 .carousel-item {
   height: auto;
 }
 
-#gallery-1797519521-260033416 .carousel-item .figure {
+#gallery-1797562936-575831792 .carousel-item .figure {
   margin: 0;
   width: 100%;
   display: flex;
@@ -4695,11 +4695,11 @@ and quietly releasing &lt;strong&gt;QField 1.3 - Ben Nevis&lt;/strong&gt; we cou
   text-align: center;
 }
 
-#gallery-1797519521-260033416 .carousel-item .figure .gallery-img {
+#gallery-1797562936-575831792 .carousel-item .figure .gallery-img {
   width: 100% !important;
 }
 
-#gallery-1797519521-260033416 .carousel-item .figure .figure-caption {
+#gallery-1797562936-575831792 .carousel-item .figure .figure-caption {
   position: absolute;
   bottom: 1rem;
   left: 50%;
@@ -4708,13 +4708,13 @@ and quietly releasing &lt;strong&gt;QField 1.3 - Ben Nevis&lt;/strong&gt; we cou
 }
 
 @media (max-width: 768px) {
-  #gallery-1797519521-260033416 .carousel-item .gallery-img {
+  #gallery-1797562936-575831792 .carousel-item .gallery-img {
     height: 300px !important;
   }
 }
 
 @media (max-width: 576px) {
-  #gallery-1797519521-260033416 .carousel-item .gallery-img {
+  #gallery-1797562936-575831792 .carousel-item .gallery-img {
     height: 250px !important;
   }
 }
@@ -4830,7 +4830,7 @@ and &lt;a href="https://twitter.com/QFieldForQGIS" target="_blank" rel="noopener
 worth 550€&lt;/li&gt;
 &lt;/ul&gt;
 &lt;div class="gallery-wrapper"
-data-gallery-id="gallery-1797519528-122323909"
+data-gallery-id="gallery-1797562944-706269148"
 data-autoplay="false"
 data-interval="5000"
 data-controls="true"
@@ -4857,17 +4857,17 @@ loading="lazy"&gt;
 &lt;figcaption class="figure-caption text-center"&gt;Assets management&lt;/figcaption&gt;&lt;/figure&gt;
 &lt;/div&gt;
 &lt;style&gt;
-#gallery-1797519528-122323909 .carousel-item .gallery-img {
+#gallery-1797562944-706269148 .carousel-item .gallery-img {
 height: 400px !important;
 width: 100% !important;
 object-fit: cover !important;
 object-position: center center !important;
 display: block !important;
 }
-#gallery-1797519528-122323909 .carousel-item {
+#gallery-1797562944-706269148 .carousel-item {
 height: auto;
 }
-#gallery-1797519528-122323909 .carousel-item .figure {
+#gallery-1797562944-706269148 .carousel-item .figure {
 margin: 0;
 width: 100%;
 display: flex;
@@ -4875,10 +4875,10 @@ justify-content: center;
 position: relative;
 text-align: center;
 }
-#gallery-1797519528-122323909 .carousel-item .figure .gallery-img {
+#gallery-1797562944-706269148 .carousel-item .figure .gallery-img {
 width: 100% !important;
 }
-#gallery-1797519528-122323909 .carousel-item .figure .figure-caption {
+#gallery-1797562944-706269148 .carousel-item .figure .figure-caption {
 position: absolute;
 bottom: 1rem;
 left: 50%;
@@ -4886,12 +4886,12 @@ transform: translateX(-50%);
 margin: 0;
 }
 @media (max-width: 768px) {
-#gallery-1797519528-122323909 .carousel-item .gallery-img {
+#gallery-1797562944-706269148 .carousel-item .gallery-img {
 height: 300px !important;
 }
 }
 @media (max-width: 576px) {
-#gallery-1797519528-122323909 .carousel-item .gallery-img {
+#gallery-1797562944-706269148 .carousel-item .gallery-img {
 height: 250px !important;
 }
 }
@@ -4921,7 +4921,7 @@ height: 250px !important;
 
 
 <div class="gallery-wrapper" 
-     data-gallery-id="gallery-1797519528-122323909"
+     data-gallery-id="gallery-1797562944-706269148"
      data-autoplay="false"
      data-interval="5000"
      data-controls="true"
@@ -4956,7 +4956,7 @@ height: 250px !important;
 
 <style>
  
-#gallery-1797519528-122323909 .carousel-item .gallery-img {
+#gallery-1797562944-706269148 .carousel-item .gallery-img {
   height: 400px !important;
   width: 100% !important;
   object-fit: cover !important;
@@ -4964,11 +4964,11 @@ height: 250px !important;
   display: block !important;
 }
 
-#gallery-1797519528-122323909 .carousel-item {
+#gallery-1797562944-706269148 .carousel-item {
   height: auto;
 }
 
-#gallery-1797519528-122323909 .carousel-item .figure {
+#gallery-1797562944-706269148 .carousel-item .figure {
   margin: 0;
   width: 100%;
   display: flex;
@@ -4977,11 +4977,11 @@ height: 250px !important;
   text-align: center;
 }
 
-#gallery-1797519528-122323909 .carousel-item .figure .gallery-img {
+#gallery-1797562944-706269148 .carousel-item .figure .gallery-img {
   width: 100% !important;
 }
 
-#gallery-1797519528-122323909 .carousel-item .figure .figure-caption {
+#gallery-1797562944-706269148 .carousel-item .figure .figure-caption {
   position: absolute;
   bottom: 1rem;
   left: 50%;
@@ -4990,13 +4990,13 @@ height: 250px !important;
 }
 
 @media (max-width: 768px) {
-  #gallery-1797519528-122323909 .carousel-item .gallery-img {
+  #gallery-1797562944-706269148 .carousel-item .gallery-img {
     height: 300px !important;
   }
 }
 
 @media (max-width: 576px) {
-  #gallery-1797519528-122323909 .carousel-item .gallery-img {
+  #gallery-1797562944-706269148 .carousel-item .gallery-img {
     height: 250px !important;
   }
 }
@@ -5130,7 +5130,7 @@ Marco Bernasocchi then welcomed everyone and introduced our company. We had thre
 
 
 <div class="gallery-wrapper" 
-     data-gallery-id="gallery-1797519518-68443373"
+     data-gallery-id="gallery-1797562933-223710113"
      data-autoplay="false"
      data-interval="5000"
      data-controls="true"
@@ -5159,7 +5159,7 @@ Marco Bernasocchi then welcomed everyone and introduced our company. We had thre
 
 <style>
  
-#gallery-1797519518-68443373 .carousel-item .gallery-img {
+#gallery-1797562933-223710113 .carousel-item .gallery-img {
   height: 400px !important;
   width: 100% !important;
   object-fit: cover !important;
@@ -5167,11 +5167,11 @@ Marco Bernasocchi then welcomed everyone and introduced our company. We had thre
   display: block !important;
 }
 
-#gallery-1797519518-68443373 .carousel-item {
+#gallery-1797562933-223710113 .carousel-item {
   height: auto;
 }
 
-#gallery-1797519518-68443373 .carousel-item .figure {
+#gallery-1797562933-223710113 .carousel-item .figure {
   margin: 0;
   width: 100%;
   display: flex;
@@ -5180,11 +5180,11 @@ Marco Bernasocchi then welcomed everyone and introduced our company. We had thre
   text-align: center;
 }
 
-#gallery-1797519518-68443373 .carousel-item .figure .gallery-img {
+#gallery-1797562933-223710113 .carousel-item .figure .gallery-img {
   width: 100% !important;
 }
 
-#gallery-1797519518-68443373 .carousel-item .figure .figure-caption {
+#gallery-1797562933-223710113 .carousel-item .figure .figure-caption {
   position: absolute;
   bottom: 1rem;
   left: 50%;
@@ -5193,13 +5193,13 @@ Marco Bernasocchi then welcomed everyone and introduced our company. We had thre
 }
 
 @media (max-width: 768px) {
-  #gallery-1797519518-68443373 .carousel-item .gallery-img {
+  #gallery-1797562933-223710113 .carousel-item .gallery-img {
     height: 300px !important;
   }
 }
 
 @media (max-width: 576px) {
-  #gallery-1797519518-68443373 .carousel-item .gallery-img {
+  #gallery-1797562933-223710113 .carousel-item .gallery-img {
     height: 250px !important;
   }
 }
@@ -5218,7 +5218,7 @@ Marco Bernasocchi then welcomed everyone and introduced our company. We had thre
 
 
 <div class="gallery-wrapper" 
-     data-gallery-id="gallery-1797519518-68848683"
+     data-gallery-id="gallery-1797562933-224496859"
      data-autoplay="false"
      data-interval="5000"
      data-controls="true"
@@ -5309,7 +5309,7 @@ Marco Bernasocchi then welcomed everyone and introduced our company. We had thre
 
 <style>
  
-#gallery-1797519518-68848683 .carousel-item .gallery-img {
+#gallery-1797562933-224496859 .carousel-item .gallery-img {
   height: 400px !important;
   width: 100% !important;
   object-fit: cover !important;
@@ -5317,11 +5317,11 @@ Marco Bernasocchi then welcomed everyone and introduced our company. We had thre
   display: block !important;
 }
 
-#gallery-1797519518-68848683 .carousel-item {
+#gallery-1797562933-224496859 .carousel-item {
   height: auto;
 }
 
-#gallery-1797519518-68848683 .carousel-item .figure {
+#gallery-1797562933-224496859 .carousel-item .figure {
   margin: 0;
   width: 100%;
   display: flex;
@@ -5330,11 +5330,11 @@ Marco Bernasocchi then welcomed everyone and introduced our company. We had thre
   text-align: center;
 }
 
-#gallery-1797519518-68848683 .carousel-item .figure .gallery-img {
+#gallery-1797562933-224496859 .carousel-item .figure .gallery-img {
   width: 100% !important;
 }
 
-#gallery-1797519518-68848683 .carousel-item .figure .figure-caption {
+#gallery-1797562933-224496859 .carousel-item .figure .figure-caption {
   position: absolute;
   bottom: 1rem;
   left: 50%;
@@ -5343,13 +5343,13 @@ Marco Bernasocchi then welcomed everyone and introduced our company. We had thre
 }
 
 @media (max-width: 768px) {
-  #gallery-1797519518-68848683 .carousel-item .gallery-img {
+  #gallery-1797562933-224496859 .carousel-item .gallery-img {
     height: 300px !important;
   }
 }
 
 @media (max-width: 576px) {
-  #gallery-1797519518-68848683 .carousel-item .gallery-img {
+  #gallery-1797562933-224496859 .carousel-item .gallery-img {
     height: 250px !important;
   }
 }
@@ -5812,24 +5812,24 @@ QField is an Open Source project led by OPENGIS.ch LLC, more <a href="/android-g
 Also if you need a specific feature, <a href="/contact/">contact us</a>
  to sponsor its development.</p>
 ]]></content:encoded><category domain="categories">android-qgis</category><category domain="categories">featured</category><category domain="categories">gis</category><category domain="categories">qfield</category><category domain="categories">qgis</category><category domain="tags">qgis.org</category></item><item><title>A star is born, QGIS mobile is now QField</title><link>https://qfield.org/blog/2015/01/28/a-star-is-born-qgis-mobile-is-now-qfield/</link><pubDate>Wed, 28 Jan 2015 08:02:57 +0000</pubDate><guid>https://qfield.org/blog/2015/01/28/a-star-is-born-qgis-mobile-is-now-qfield/</guid><description>&lt;div class="gallery-wrapper"
-data-gallery-id="gallery-1797519520-840992473"
+data-gallery-id="gallery-1797562936-805952971"
 data-autoplay="false"
 data-interval="5000"
 data-controls="true"
 data-indicators="true"&gt;
 &lt;/div&gt;
 &lt;style&gt;
-#gallery-1797519520-840992473 .carousel-item .gallery-img {
+#gallery-1797562936-805952971 .carousel-item .gallery-img {
 height: 400px !important;
 width: 100% !important;
 object-fit: cover !important;
 object-position: center center !important;
 display: block !important;
 }
-#gallery-1797519520-840992473 .carousel-item {
+#gallery-1797562936-805952971 .carousel-item {
 height: auto;
 }
-#gallery-1797519520-840992473 .carousel-item .figure {
+#gallery-1797562936-805952971 .carousel-item .figure {
 margin: 0;
 width: 100%;
 display: flex;
@@ -5837,10 +5837,10 @@ justify-content: center;
 position: relative;
 text-align: center;
 }
-#gallery-1797519520-840992473 .carousel-item .figure .gallery-img {
+#gallery-1797562936-805952971 .carousel-item .figure .gallery-img {
 width: 100% !important;
 }
-#gallery-1797519520-840992473 .carousel-item .figure .figure-caption {
+#gallery-1797562936-805952971 .carousel-item .figure .figure-caption {
 position: absolute;
 bottom: 1rem;
 left: 50%;
@@ -5848,12 +5848,12 @@ transform: translateX(-50%);
 margin: 0;
 }
 @media (max-width: 768px) {
-#gallery-1797519520-840992473 .carousel-item .gallery-img {
+#gallery-1797562936-805952971 .carousel-item .gallery-img {
 height: 300px !important;
 }
 }
 @media (max-width: 576px) {
-#gallery-1797519520-840992473 .carousel-item .gallery-img {
+#gallery-1797562936-805952971 .carousel-item .gallery-img {
 height: 250px !important;
 }
 }
@@ -5865,7 +5865,7 @@ height: 250px !important;
 
 
 <div class="gallery-wrapper" 
-     data-gallery-id="gallery-1797519520-840992473"
+     data-gallery-id="gallery-1797562936-805952971"
      data-autoplay="false"
      data-interval="5000"
      data-controls="true"
@@ -5875,7 +5875,7 @@ height: 250px !important;
 
 <style>
  
-#gallery-1797519520-840992473 .carousel-item .gallery-img {
+#gallery-1797562936-805952971 .carousel-item .gallery-img {
   height: 400px !important;
   width: 100% !important;
   object-fit: cover !important;
@@ -5883,11 +5883,11 @@ height: 250px !important;
   display: block !important;
 }
 
-#gallery-1797519520-840992473 .carousel-item {
+#gallery-1797562936-805952971 .carousel-item {
   height: auto;
 }
 
-#gallery-1797519520-840992473 .carousel-item .figure {
+#gallery-1797562936-805952971 .carousel-item .figure {
   margin: 0;
   width: 100%;
   display: flex;
@@ -5896,11 +5896,11 @@ height: 250px !important;
   text-align: center;
 }
 
-#gallery-1797519520-840992473 .carousel-item .figure .gallery-img {
+#gallery-1797562936-805952971 .carousel-item .figure .gallery-img {
   width: 100% !important;
 }
 
-#gallery-1797519520-840992473 .carousel-item .figure .figure-caption {
+#gallery-1797562936-805952971 .carousel-item .figure .figure-caption {
   position: absolute;
   bottom: 1rem;
   left: 50%;
@@ -5909,13 +5909,13 @@ height: 250px !important;
 }
 
 @media (max-width: 768px) {
-  #gallery-1797519520-840992473 .carousel-item .gallery-img {
+  #gallery-1797562936-805952971 .carousel-item .gallery-img {
     height: 300px !important;
   }
 }
 
 @media (max-width: 576px) {
-  #gallery-1797519520-840992473 .carousel-item .gallery-img {
+  #gallery-1797562936-805952971 .carousel-item .gallery-img {
     height: 250px !important;
   }
 }
